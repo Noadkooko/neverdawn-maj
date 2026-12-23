@@ -1,0 +1,50 @@
+﻿NEVERDAWN - INSTALL AND PLAY
+============================
+
+WHAT YOU NEED
+- Minecraft Java, purchased. Everyone needs their own.
+- A PC with at least 16 GB of memory and 5 GB of free space.
+- The file NEVERDAWN.zip, downloaded from the project page.
+  DO NOT UNZIP IT.
+
+INSTALL (only once)
+1. Go to curseforge.com, download the CurseForge app and install it.
+2. Open it and choose Minecraft.
+3. Click "Create Custom Profile", then "Import".
+4. Pick NEVERDAWN.zip and wait until it is done.
+5. A warning mentions files that do not come from CurseForge:
+   keep ALL files. Do not choose "CurseForge Files Only".
+6. CurseForge gear > Minecraft > Allocated Memory:
+   - 16 GB PC: set 8 GB (8192)
+   - 32 GB PC: set 10 GB (10240)
+7. Click "Play" and sign in with your Minecraft account.
+   The first launch takes several minutes. Do not close the window.
+8. Essential shows its terms: read them and accept them yourself.
+9. In your first world, the game asks in the chat whether your PC is small,
+   medium or powerful. Click the answer, then press Enter.
+
+UPDATES
+Nothing to do. The zip is installed only once.
+At each launch, the game checks for a new version, downloads only what
+changed, then opens normally.
+Your worlds, key bindings and settings are left alone.
+Without internet, the game opens with the version you already have.
+Do not add or remove mods: you could no longer join your friends.
+
+PLAYING WITH FRIENDS
+1. Become friends: main menu > Extras > Friends (Essential).
+2. The host, the one with the best PC, clicks "New game".
+3. The waiting room opens: they invite their friends, then click "Start"
+   when everyone is there.
+4. The intro, the opening and the jobs are chosen together.
+The game stays open as long as the host is playing.
+
+SOMETHING WRONG?
+- The game closes while starting: check the memory (step 6) and that you
+  kept all files (step 5).
+- It runs slowly: pick "small PC", then turn shaders off.
+- The screen gets blurry: your character is thirsty, drink.
+- You cannot join a friend: both close and restart the game to get the same
+  version.
+- Anything else: note where you were and what you were doing, take a
+  screenshot, and send it to the person who gave you the pack.

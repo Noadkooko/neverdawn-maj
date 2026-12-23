@@ -1,0 +1,50 @@
+﻿NEVERDAWN - INSTALLER ET JOUER
+==============================
+
+CE QU'IL TE FAUT
+- Minecraft Java, acheté. Chacun doit avoir le sien.
+- Un PC avec au moins 16 Go de mémoire et 5 Go libres.
+- Le fichier NEVERDAWN.zip, téléchargé sur la page du projet.
+  NE LE DÉCOMPRESSE PAS.
+
+INSTALLER (une seule fois)
+1. Va sur curseforge.com, télécharge l'appli CurseForge et installe-la.
+2. Ouvre-la et choisis Minecraft.
+3. Clique sur "Create Custom Profile", puis sur "Import".
+4. Choisis le fichier NEVERDAWN.zip et attends la fin.
+5. Un avertissement parle de fichiers qui ne viennent pas de CurseForge :
+   garde TOUS les fichiers. Ne choisis pas "CurseForge Files Only".
+6. Roue dentée de CurseForge > Minecraft > mémoire (Allocated Memory) :
+   - PC de 16 Go : mets 8 Go (8192)
+   - PC de 32 Go : mets 10 Go (10240)
+7. Clique sur "Play" et connecte-toi avec ton compte Minecraft.
+   La première ouverture dure plusieurs minutes. Ne ferme pas la fenêtre.
+8. Essential montre ses conditions : lis-les et accepte-les toi-même.
+9. Dans ton premier monde, le jeu demande dans la discussion si ton PC est
+   petit, moyen ou puissant. Clique sur la réponse, puis appuie sur Entrée.
+
+LES MISES À JOUR
+Rien à faire. Le zip ne s'installe qu'une fois.
+À chaque lancement, le jeu regarde s'il y a une nouvelle version, télécharge
+seulement ce qui a changé, puis s'ouvre normalement.
+Tes mondes, tes touches et tes réglages ne sont pas touchés.
+Sans internet, le jeu s'ouvre avec la version que tu as déjà.
+N'ajoute pas et n'enlève pas de mod : tu ne pourrais plus rejoindre tes amis.
+
+JOUER AVEC DES AMIS
+1. Ajoutez-vous en amis : menu principal > Extras > Amis (Essential).
+2. L'hôte, celui qui a le meilleur PC, clique sur "Nouvelle partie".
+3. La salle d'attente s'ouvre : il invite ses amis, puis clique sur
+   "Commencer" quand tout le monde est là.
+4. L'intro, le choix du début et des métiers se font ensemble.
+La partie reste ouverte tant que l'hôte joue.
+
+UN PROBLÈME ?
+- Le jeu se ferme au démarrage : vérifie la mémoire (étape 6) et que tu as
+  gardé tous les fichiers (étape 5).
+- Ça rame : choisis "petit PC", puis coupe les shaders.
+- L'écran devient flou : ton personnage a soif, bois.
+- Impossible de rejoindre un ami : fermez et relancez le jeu tous les deux
+  pour avoir la même version.
+- Autre chose : note où tu étais et ce que tu faisais, prends une image de
+  l'écran, et envoie-les à la personne qui t'a donné le pack.
