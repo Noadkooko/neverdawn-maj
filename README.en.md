@@ -1,55 +1,81 @@
 <p align="center"><img src="images/menu.jpg" alt="The NEVERDAWN menu: a beach at sunset, a stranded cargo ship, a campfire" width="100%"></p>
 
 <h1 align="center">NEVERDAWN</h1>
-<p align="center"><b>A zombie apocalypse Minecraft modpack with a real story, an endless world and an ending you choose.</b><br>
-Minecraft Java 1.20.1 · Forge · solo or with friends · in English and French</p>
+<p align="center"><b>The end of the world has a story. And you get to choose how it ends.</b><br>
+A zombie apocalypse modpack for Minecraft Java 1.20.1, solo or with friends, in English and French.</p>
 <p align="center"><a href="#install-the-game">Install</a> · <a href="#updates">Updates</a> · <a href="#something-wrong">Something wrong?</a> · <a href="README.md">Français</a></p>
 
 > **Test version.** The pack is still being tested between friends, so expect a few bugs.
 
-## The story
+## The last bulletin
 
-On the radio, the same news bulletin has been looping for weeks. Nobody records it any more. But somebody read it one last time, and not all of it is true.
+A radio crackles in an empty house. A woman's voice, very calm, has been reading the same message on a loop for weeks.
 
-You wake up in the middle of what is left: a crashed coach, a shelter whose generator is dying, a camp counting on your watch. Survive, follow the trail, and decide how it ends. **There are three endings.** The story is never mandatory: you can also just explore, build and hold on.
+> *"Go to the reception centre in your area. A preventive treatment is waiting for you there. You do not need to be ill. Do not stay alone."*
 
-## What is inside
+The centres are empty. The camp beds are still there, in rows. And the people who took the treatment are walking around outside.
 
-**A world to search**
-- Towns, villages and lone places set in an endless world: power plant, castle, military zones, zoo, thermal baths, offshore platforms and many more
-- The more dangerous a place is, the further away and the better guarded it is
-- A large casino run by survivors: roulette, blackjack, slot machines, dice, and a vault to open
+You were not there to understand. You wake up afterwards: lying in an overturned coach, deep in a shelter whose generator is giving out, by a campfire where it is your turn to keep watch, or in the back of a convoy that will never arrive. It is up to you to find out who lied, and why.
 
-**The infected, and nothing else**
-- No creepers, no skeletons: only the infected, and some wildlife
-- When you die, **your body gets back up with your face and your gear**. Put it down to get everything back; the longer you wait, the stronger it grows
-- Hordes announced in advance, to prepare for or to turn off
+**There are three endings.** None of them is mandatory: if you would rather search, build and make it through the night, the world carries on without you to save it.
 
-**Bosses with a past**
-- 13 bosses with their own arena, attacks, entrance scene and health bar, then the First, at the very end
-- And one you make yourself: your own body, if you leave it out there too long
-- Trophies to display and accessories to earn
+## You die. It gets back up.
 
-**Your way to survive**
-- 12 jobs, each with strengths, a weakness and starting gear
-- 79 modules to fit on weapons and armour, replacing enchanted books
-- A skill tree where you cannot take everything: you have to choose
-- A refuge to expand, and survivors to recruit, protect, and possibly lose
-- More than 1,300 quests in a book illustrated page by page
+Here, you do not pick your things up from a neat little pile. **Your body stands up again, with your face, your armour and your weapon.** To get everything back, you have to put it down.
 
-**A game set up your way**
-- Three game modes and more than 70 settings: number of infected, loot, experience, hordes, bosses, and even heat, cold and thirst if you would rather do without
-- A "Random" button for those who like a challenge
+The longer you wait, the stronger it gets. Leave it out there for a really long time and it stops being just another infected. It becomes a boss. *You*, only worse.
+
+## Monsters who used to be someone
+
+Thirteen bosses, each with a place, attacks and a way to be beaten. Here are a few:
+
+| | |
+|---|---|
+| **The Night Nurse** | She gave the injections, then she got one herself. She still does her rounds between the beds. |
+| **The Diver** | He still cleans the windows of the great aquarium. In the water you can barely touch him: you have to drain the tank. |
+| **The Barker** | At the theme park, he announces his attacks through a megaphone. Listen carefully, and switch the power back on at the right moment. |
+| **The Lookout** | Just one human, at the top of the ski resort, with a scoped rifle. Look for the glint before the shot. |
+| **The Ringleader** | This one you call yourself, by cranking a siren in the middle of the night. You asked for it. |
+
+At the very end of the story, **the First** is waiting. That is all we will say.
+
+Every victory leaves you a trophy to display at home, and what you need to craft a unique item.
+
+## A world to search, not a backdrop
+
+- **Towns, villages and forgotten places** in an endless world: a power plant, a castle, military bases, a zoo, thermal baths in the snow, an abandoned festival, an oil tanker broken in two out at sea
+- **Danger has to be earned**: the richest places are further away, better hidden and better guarded
+- **The Last Table**, a giant casino that survivors have brought back to life. Roulette, blackjack, slot machines, liar's dice, rat fights, and a vault in the basement nobody has managed to open
+- **Only the infected**: no creepers or skeletons to spoil the mood
+
+## The night they come
+
+Hordes give you notice. You have two days to nail up planks, set traps and count your bullets. If you are far from your base that evening, they will not waste time on your walls: they come for you.
+
+Not in the mood? One setting, and there are no more hordes.
+
+## Who were you, before?
+
+- **12 jobs**: nurse, firefighter, burglar, gamekeeper… Each has strengths, a weakness, and whatever was in their pockets
+- **79 modules** to fit on weapons and protection, replacing enchanted books: extended handle, serrated blade and many more
+- **A skill tree where you have to choose**: even after beating every boss, you cannot take it all
+- **A refuge to expand**, with survivors who have a name and a trade. They can die. For real
+- **A dog.** Obviously
+- **More than 1,300 quests**, in a book drawn page by page that changes as you progress
+
+## Your game, your rules
+
+Three game modes and more than 70 settings: how many infected, how fast, loot, hordes, bosses, experience. Heat, cold and thirst get on your nerves? Turn them off. Fancy a silly challenge? The "Random" button draws everything at random, and a code lets you give a friend the very same game.
 
 ## How it differs from other zombie packs
 
 | Often, elsewhere | In NEVERDAWN |
 |---|---|
-| Survive, again and again | A story with a beginning, choices and three endings |
-| One city repeated forever | Towns and places built for this pack |
-| Zombies, and a horde now and then | Bosses with an arena and a past, and your own body to face |
-| You appear in a field with nothing | Four staged openings, a job and its gear |
-| One imposed difficulty | Everything can be tuned, from relaxed to nightmare |
+| You survive, again and again | An investigation, choices and three real endings |
+| The same city, forever | Towns and places built one by one for this pack |
+| Zombies, then more zombies | Bosses with a past, and your own body to face |
+| You appear in a field with nothing | Four staged awakenings, a job and its gear |
+| One difficulty for everyone | Everything can be tuned, from a stroll to a nightmare |
 
 ## Playing with friends
 
@@ -61,7 +87,7 @@ Everything works solo or together. The host creates the game, opens the waiting 
 
 You need **Minecraft Java** (purchased), the **CurseForge** app, 5 GB of free space and at least 16 GB of memory.
 
-1. Download **`NEVERDAWN.zip`** with the link Noadkoko gave you: it is not on this page, the pack is shared between friends. **Do not unzip it.**
+1. Download **`NEVERDAWN.zip`** *(coming very soon on this page)*. **Do not unzip it.**
 2. Open CurseForge, choose **Minecraft**, then **Create Custom Profile** and **Import**. Pick the file.
 3. CurseForge mentions files that do not come from CurseForge: **keep all files**. Do not choose "CurseForge Files Only", or the game will not work.
 4. In CurseForge settings (the gear), Minecraft section, set memory to **8 GB** (16 GB PC) or **10 GB** (32 GB PC).

@@ -1,55 +1,81 @@
 <p align="center"><img src="images/menu.jpg" alt="Le menu de NEVERDAWN : une plage au coucher du soleil, un cargo échoué, un feu de camp" width="100%"></p>
 
 <h1 align="center">NEVERDAWN</h1>
-<p align="center"><b>Un modpack Minecraft d'apocalypse zombie avec une vraie histoire, un monde sans fin et une fin que tu choisis.</b><br>
-Minecraft Java 1.20.1 · Forge · seul ou entre amis · en français et en anglais</p>
+<p align="center"><b>La fin du monde a une histoire. Et tu peux en choisir la fin.</b><br>
+Un modpack d'apocalypse zombie pour Minecraft Java 1.20.1, seul ou entre amis, en français et en anglais.</p>
 <p align="center"><a href="#installer-le-jeu">Installer</a> · <a href="#les-mises-à-jour">Mises à jour</a> · <a href="#un-problème-">Un problème ?</a> · <a href="README.en.md">English</a></p>
 
 > **Version d'essai.** Le pack est encore testé entre amis : il peut rester des bugs.
 
-## L'histoire
+## Le dernier bulletin
 
-À la radio, le même bulletin tourne en boucle depuis des semaines. Plus personne ne l'enregistre. Quelqu'un l'a pourtant lu une dernière fois, et tout n'y est pas vrai.
+Une radio grésille dans une maison vide. Une voix de femme, très calme, lit le même message en boucle depuis des semaines.
 
-Tu te réveilles au milieu de ce qui reste : un car accidenté, un abri dont le générateur lâche, un camp qui compte sur ton tour de garde. À toi de survivre, de remonter la piste et de décider comment ça se termine. **Il y a trois fins.** L'histoire n'est jamais obligatoire : tu peux aussi juste explorer, construire et tenir.
+> *« Rejoignez les centres d'accueil de votre secteur. Un traitement préventif vous y attend. Il n'est pas nécessaire d'être malade. Ne restez pas seuls. »*
 
-## Ce qu'il y a dedans
+Les centres sont vides. Les lits de camp y sont encore, en rangées. Et ceux qui avaient reçu le traitement marchent dehors.
 
-**Un monde à fouiller**
-- Des villes, des villages et des lieux isolés placés dans un monde sans fin : centrale, château, zones militaires, zoo, thermes, plateformes en mer, et bien d'autres
-- Plus un lieu est dangereux, plus il est loin et bien gardé
-- Un grand casino tenu par des survivants : roulette, blackjack, machines à sous, dés, et un coffre-fort à ouvrir
+Tu n'étais pas là pour comprendre. Tu te réveilles après : couché dans un car renversé, au fond d'un abri dont le générateur rend l'âme, près d'un feu de camp où c'est ton tour de garde, ou à l'arrière d'un convoi qui n'arrivera pas. À toi de trouver qui a menti, et pourquoi.
 
-**Des infectés, et rien d'autre**
-- Pas de creepers ni de squelettes : seulement des infectés, et quelques animaux
-- Si tu meurs, **ton cadavre se relève avec ton visage et tes affaires**. Il faut l'abattre pour tout récupérer, et plus tu attends, plus il devient fort
-- Des hordes annoncées à l'avance, à préparer ou à désactiver
+**Il y a trois fins.** Aucune n'est obligatoire : si tu préfères fouiller, bâtir et tenir la nuit, le monde continue sans toi pour le sauver.
 
-**Des boss qui ont une histoire**
-- 13 boss avec leur arène, leurs attaques, leur scène d'arrivée et leur barre de vie, puis le Premier, tout au bout
-- Et un dernier que tu fabriques toi-même : ton propre cadavre, si tu l'abandonnes trop longtemps
-- Des trophées à exposer et des accessoires à gagner
+## Tu meurs ? Il se relève.
 
-**Ta façon de survivre**
-- 12 métiers, chacun avec ses points forts, son point faible et son matériel de départ
-- 79 modules à monter sur tes armes et tes armures, à la place des livres d'enchantement
-- Un arbre de compétences où l'on ne peut pas tout prendre : il faut choisir
-- Un refuge à agrandir, des survivants à recruter, à protéger, et que tu peux perdre
-- Plus de 1 300 quêtes, avec un livre illustré page par page
+Ici, on ne ramasse pas ses affaires sur un petit tas. **Ton cadavre se remet debout, avec ton visage, ton armure et ton arme.** Pour tout récupérer, il faut l'abattre.
 
-**Une partie à ton goût**
-- Trois modes de jeu, et plus de 70 réglages : nombre d'infectés, butin, expérience, hordes, boss, et même la chaleur, le froid et la soif à couper si ça t'embête
-- Un bouton « Aléatoire » pour les amateurs de défis
+Et plus tu traînes, plus il devient fort. Si tu l'abandonnes vraiment longtemps, il cesse d'être un simple infecté. Il devient un boss. *Toi*, en pire.
+
+## Des monstres qui étaient quelqu'un
+
+Treize boss, chacun avec son lieu, ses attaques et sa façon d'être battu. En voici quelques-uns :
+
+| | |
+|---|---|
+| **La Veilleuse** | Infirmière de nuit. Elle a fait les piqûres, puis elle en a reçu une. Elle continue sa ronde entre les lits. |
+| **Le Scaphandrier** | Il nettoie encore les vitres du grand aquarium. Dans l'eau, tu ne peux presque rien contre lui : il faut vider le bassin. |
+| **Le Bonimenteur** | Au parc d'attractions, il annonce ses coups dans son mégaphone. Écoute bien, et remets le courant au bon moment. |
+| **La Guetteuse** | Une seule humaine, en haut de la station de ski, avec un fusil à lunette. Cherche le reflet avant le tir. |
+| **Le Meneur** | Lui, c'est toi qui l'appelles, en tournant une sirène à manivelle en pleine nuit. Tu l'auras voulu. |
+
+Tout au bout de l'histoire attend **le Premier**. On ne t'en dit pas plus.
+
+Chaque victoire laisse un trophée à exposer chez toi, et de quoi fabriquer un objet unique.
+
+## Un monde à fouiller, pas un décor
+
+- **Des villes, des villages et des lieux perdus**, dans un monde sans fin : une centrale, un château, des bases militaires, un zoo, des thermes sous la neige, un festival abandonné, un pétrolier brisé en deux au large
+- **Le danger se mérite** : les endroits les plus riches sont plus loin, mieux cachés et mieux gardés
+- **Le Dernier Tapis**, un casino géant que des survivants ont remis en marche. Roulette, blackjack, machines à sous, dés menteurs, combats de rats, et une chambre forte au sous-sol que personne n'a réussi à ouvrir
+- **Seulement des infectés** : pas de creeper ni de squelette pour casser l'ambiance
+
+## La nuit où ils viennent
+
+Les hordes préviennent. Tu as deux jours pour clouer des planches, poser des pièges et compter tes balles. Si tu es loin de ta base ce soir-là, elles ne perdent pas leur temps avec tes murs : elles viennent te chercher, toi.
+
+Pas envie ? Un réglage, et il n'y a plus de horde.
+
+## Qui étais-tu, avant ?
+
+- **12 métiers** : infirmier, pompier, cambrioleur, garde-chasse… Chacun a ses forces, sa faiblesse et ce qu'il avait dans les poches
+- **79 modules** à monter sur tes armes et tes protections, à la place des livres d'enchantement : manche rallongé, lame dentelée et bien d'autres
+- **Un arbre de compétences où il faut choisir** : même en battant tous les boss, tu ne pourras pas tout prendre
+- **Un refuge à faire grandir**, avec des survivants qui ont un nom et un métier. Ils peuvent mourir. Vraiment
+- **Un chien.** Évidemment
+- **Plus de 1 300 quêtes**, dans un livre dessiné page par page, qui change quand tu avances
+
+## C'est ta partie
+
+Trois modes de jeu et plus de 70 réglages : le nombre d'infectés, leur vitesse, le butin, les hordes, les boss, l'expérience. La chaleur, le froid et la soif t'embêtent ? Coupe-les. Envie d'un défi idiot ? Le bouton « Aléatoire » tire tout au sort, et un code permet de donner la même partie à un ami.
 
 ## Ce qui change par rapport aux autres packs zombie
 
 | Souvent, ailleurs | Dans NEVERDAWN |
 |---|---|
-| Survivre, encore et encore | Une histoire avec un début, des choix et trois fins |
-| Une ville qui se répète à l'infini | Des villes et des lieux construits pour ce pack |
-| Des zombies et une horde de temps en temps | Des boss avec leur arène et leur passé, et ton propre cadavre à affronter |
-| On apparaît dans un champ, sans rien | Quatre débuts mis en scène, un métier et son matériel |
-| Une difficulté imposée | Tout se règle, du mode tranquille au cauchemar |
+| On survit, encore et encore | Une enquête, des choix et trois vraies fins |
+| La même ville, à l'infini | Des villes et des lieux construits un par un pour ce pack |
+| Des zombies, puis d'autres zombies | Des boss qui ont un passé, et ton propre cadavre à affronter |
+| On apparaît dans un champ, sans rien | Quatre réveils mis en scène, un métier et son matériel |
+| Une difficulté pour tout le monde | Tout se règle, de la balade au cauchemar |
 
 ## Jouer entre amis
 
@@ -61,7 +87,7 @@ Tout se fait seul ou à plusieurs. L'hôte crée la partie, ouvre la salle d'att
 
 Il te faut **Minecraft Java** (acheté), l'appli **CurseForge**, 5 Go libres et au moins 16 Go de mémoire.
 
-1. Télécharge le fichier **`NEVERDAWN.zip`** avec le lien que Noadkoko t'a donné : il n'est pas sur cette page, le pack se partage entre amis. **Ne le décompresse pas.**
+1. Télécharge le fichier **`NEVERDAWN.zip`** *(il arrive très bientôt sur cette page)*. **Ne le décompresse pas.**
 2. Ouvre CurseForge, choisis **Minecraft**, puis **Create Custom Profile** et **Import**. Choisis le fichier.
 3. CurseForge parle de fichiers qui ne viennent pas de chez lui : **garde tous les fichiers**. Ne choisis pas « CurseForge Files Only », sinon le jeu ne marche pas.
 4. Dans les réglages de CurseForge (la roue dentée), partie Minecraft, mets la mémoire à **8 Go** (PC de 16 Go) ou **10 Go** (PC de 32 Go).
