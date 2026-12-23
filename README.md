@@ -61,7 +61,7 @@ Tout se fait seul ou à plusieurs. L'hôte crée la partie, ouvre la salle d'att
 
 Il te faut **Minecraft Java** (acheté), l'appli **CurseForge**, 5 Go libres et au moins 16 Go de mémoire.
 
-1. Télécharge le fichier **`NEVERDAWN.zip`** *(il arrive très bientôt sur cette page)*. **Ne le décompresse pas.**
+1. Télécharge le fichier **`NEVERDAWN.zip`** avec le lien que Noadkoko t'a donné : il n'est pas sur cette page, le pack se partage entre amis. **Ne le décompresse pas.**
 2. Ouvre CurseForge, choisis **Minecraft**, puis **Create Custom Profile** et **Import**. Choisis le fichier.
 3. CurseForge parle de fichiers qui ne viennent pas de chez lui : **garde tous les fichiers**. Ne choisis pas « CurseForge Files Only », sinon le jeu ne marche pas.
 4. Dans les réglages de CurseForge (la roue dentée), partie Minecraft, mets la mémoire à **8 Go** (PC de 16 Go) ou **10 Go** (PC de 32 Go).

@@ -4,7 +4,7 @@
 WHAT YOU NEED
 - Minecraft Java, purchased. Everyone needs their own.
 - A PC with at least 16 GB of memory and 5 GB of free space.
-- The file NEVERDAWN.zip, downloaded from the project page.
+- The file NEVERDAWN.zip, with the link given by Noadkoko.
   DO NOT UNZIP IT.
 
 INSTALL (only once)

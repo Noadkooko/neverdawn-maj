@@ -61,7 +61,7 @@ Everything works solo or together. The host creates the game, opens the waiting 
 
 You need **Minecraft Java** (purchased), the **CurseForge** app, 5 GB of free space and at least 16 GB of memory.
 
-1. Download **`NEVERDAWN.zip`** *(coming very soon on this page)*. **Do not unzip it.**
+1. Download **`NEVERDAWN.zip`** with the link Noadkoko gave you: it is not on this page, the pack is shared between friends. **Do not unzip it.**
 2. Open CurseForge, choose **Minecraft**, then **Create Custom Profile** and **Import**. Pick the file.
 3. CurseForge mentions files that do not come from CurseForge: **keep all files**. Do not choose "CurseForge Files Only", or the game will not work.
 4. In CurseForge settings (the gear), Minecraft section, set memory to **8 GB** (16 GB PC) or **10 GB** (32 GB PC).
