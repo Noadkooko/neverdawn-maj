@@ -19,11 +19,20 @@ You were not there to understand. You wake up afterwards: lying in an overturned
 
 **There are three endings.** None of them is mandatory: if you would rather search, build and make it through the night, the world carries on without you to save it.
 
+<p align="center"><img src="images/28_ville_aube.jpg" width="100%" alt="A town given back to nature at sunrise."><br><em>A town given back to nature at sunrise.</em></p>
+
+<table>
+<tr><td width="50%"><img src="images/01_rue_crepuscule.jpg" alt="An abandoned street at sunset, its sidewalks reclaimed by plants."><br><em>An abandoned street at sunset, its sidewalks reclaimed by plants.</em></td><td width="50%"><img src="images/27_grande_ville_aube.jpg" alt="A large city at sunrise, wrapped in mist."><br><em>A large city at sunrise, wrapped in mist.</em></td></tr>
+<tr><td width="50%"><img src="images/02_village.jpg" alt="The rooftops of a French village, with its water tower and overgrown gardens."><br><em>The rooftops of a French village, with its water tower and overgrown gardens.</em></td><td width="50%"><img src="images/30_hameau_aube.jpg" alt="A hamlet in the tall grass at sunrise."><br><em>A hamlet in the tall grass at sunrise.</em></td></tr>
+</table>
+
 ## You die. It gets back up.
 
 Here, you do not pick your things up from a neat little pile. **Your body stands up again, with your face, your armour and your weapon.** To get everything back, you have to put it down.
 
 The longer you wait, the stronger it gets. Leave it out there for a really long time and it stops being just another infected. It becomes a boss. *You*, only worse.
+
+<p align="center"><img src="images/24_cadavre_zombie.jpg" width="100%" alt="After you die, your body rises as an infected, still wearing your gear."><br><em>After you die, your body rises as an infected, still wearing your gear.</em></p>
 
 ## Monsters who used to be someone
 
@@ -41,6 +50,12 @@ At the very end of the story, **the First** is waiting. That is all we will say.
 
 Every victory leaves you a trophy to display at home, and what you need to craft a unique item.
 
+<p align="center"><img src="images/19_boss_le_premier.jpg" width="100%" alt="The First, chained at the bottom of its crater."><br><em>The First, chained at the bottom of its crater.</em></p>
+
+<table>
+<tr><td width="50%"><img src="images/20_boss_percepteur.jpg" alt="The Toll Collector in his box, shotgun in hand."><br><em>The Toll Collector in his box, shotgun in hand.</em></td><td width="50%"><img src="images/21_boss_veilleuse.jpg" alt="The Night Nurse, in a sports hall turned into a makeshift hospital."><br><em>The Night Nurse, in a sports hall turned into a makeshift hospital.</em></td></tr>
+</table>
+
 ## A world to search, not a backdrop
 
 - **Towns, villages and forgotten places** in an endless world: a power plant, a castle, military bases, a zoo, thermal baths in the snow, an abandoned festival, an oil tanker broken in two out at sea
@@ -48,11 +63,22 @@ Every victory leaves you a trophy to display at home, and what you need to craft
 - **The Last Table**, a giant casino that survivors have brought back to life. Roulette, blackjack, slot machines, liar's dice, rat fights, and a vault in the basement nobody has managed to open
 - **Only the infected**: no creepers or skeletons to spoil the mood
 
+<p align="center"><img src="images/04_centrale_couchant.jpg" width="100%" alt="The nuclear plant's cooling towers at sunset, one of them collapsed."><br><em>The nuclear plant's cooling towers at sunset, one of them collapsed.</em></p>
+
+<table>
+<tr><td width="50%"><img src="images/06_chateau.jpg" alt="A medieval castle on its mound, in the middle of a tall spruce forest."><br><em>A medieval castle on its mound, in the middle of a tall spruce forest.</em></td><td width="50%"><img src="images/13_paquebot.jpg" alt="An ocean liner adrift at sunset."><br><em>An ocean liner adrift at sunset.</em></td></tr>
+<tr><td width="50%"><img src="images/14_plateforme.jpg" alt="An offshore oil rig, seen from the waterline."><br><em>An offshore oil rig, seen from the waterline.</em></td><td width="50%"><img src="images/07_casino_facade.jpg" alt="The casino &quot;Le Dernier Tapis&quot; at nightfall: half of its sign still glows."><br><em>The casino &quot;Le Dernier Tapis&quot; at nightfall: half of its sign still glows.</em></td></tr>
+<tr><td width="50%"><img src="images/08_casino_salle.jpg" alt="The casino floor: tables, a piano and neon lights still burning."><br><em>The casino floor: tables, a piano and neon lights still burning.</em></td><td width="50%"><img src="images/10_parc_attractions.jpg" alt="An amusement park in the mist: Ferris wheel, rides and a full parking lot."><br><em>An amusement park in the mist: Ferris wheel, rides and a full parking lot.</em></td></tr>
+<tr><td width="50%"><img src="images/11_zoo.jpg" alt="The zoo and its enclosures, seen from above."><br><em>The zoo and its enclosures, seen from above.</em></td><td width="50%"><img src="images/12_base_aerienne.jpg" alt="The forbidden air base: a derelict plane on the runway, camouflaged hangars and a fenced area."><br><em>The forbidden air base: a derelict plane on the runway, camouflaged hangars and a fenced area.</em></td></tr>
+</table>
+
 ## The night they come
 
 Hordes give you notice. You have two days to nail up planks, set traps and count your bullets. If you are far from your base that evening, they will not waste time on your walls: they come for you.
 
 Not in the mood? One setting, and there are no more hordes.
+
+<p align="center"><img src="images/22_horde_nuit.jpg" width="100%" alt="A horde coming up the street at night, between the fires."><br><em>A horde coming up the street at night, between the fires.</em></p>
 
 ## Who were you, before?
 
@@ -63,9 +89,23 @@ Not in the mood? One setting, and there are no more hordes.
 - **A dog.** Obviously
 - **More than 1,300 quests**, in a book drawn page by page that changes as you progress
 
+<p align="center"><img src="images/23_feu_de_camp.jpg" width="100%" alt="Three survivors and the dog around the fire at nightfall."><br><em>Three survivors and the dog around the fire at nightfall.</em></p>
+
+<table>
+<tr><td width="50%"><img src="images/17_refuge.jpg" alt="A fenced warehouse, one of the places to settle your shelter."><br><em>A fenced warehouse, one of the places to settle your shelter.</em></td><td width="50%"><img src="images/15_village_marche.jpg" alt="The survivors' walled market village, at the foot of the hills."><br><em>The survivors' walled market village, at the foot of the hills.</em></td></tr>
+</table>
+
+<p align="center"><img src="images/31_livre_de_quetes.jpg" width="100%" alt="The quest book, here the casino games page."><br><em>The quest book, here the casino games page.</em></p>
+
 ## Your game, your rules
 
 Three game modes and more than 70 settings: how many infected, how fast, loot, hordes, bosses, experience. Heat, cold and thirst get on your nerves? Turn them off. Fancy a silly challenge? The "Random" button draws everything at random, and a code lets you give a friend the very same game.
+
+<p align="center"><img src="images/25_reglages_partie.jpg" width="100%" alt="The game settings, chosen when creating the world."><br><em>The game settings, chosen when creating the world.</em></p>
+
+<table>
+<tr><td width="50%"><img src="images/26_choix_metier.jpg" alt="Choosing your former job: strengths, weakness, know-how and starting kit."><br><em>Choosing your former job: strengths, weakness, know-how and starting kit.</em></td></tr>
+</table>
 
 ## How it differs from other zombie packs
 
@@ -87,7 +127,7 @@ Everything works solo or together. The host creates the game, opens the waiting 
 
 You need **Minecraft Java** (purchased), the **CurseForge** app, 5 GB of free space and at least 16 GB of memory.
 
-1. Download **`NEVERDAWN.zip`** *(coming very soon on this page)*. **Do not unzip it.**
+1. Download **`NEVERDAWN_1.0.1.zip`**: [click here](https://github.com/Noadkooko/neverdawn-maj/releases/download/1.0.1/NEVERDAWN_1.0.1.zip). **Do not unzip it.**
 2. Open CurseForge, choose **Minecraft**, then **Create Custom Profile** and **Import**. Pick the file.
 3. CurseForge mentions files that do not come from CurseForge: **keep all files**. Do not choose "CurseForge Files Only", or the game will not work.
 4. In CurseForge settings (the gear), Minecraft section, set memory to **8 GB** (16 GB PC) or **10 GB** (32 GB PC).

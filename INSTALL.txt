@@ -4,14 +4,14 @@
 WHAT YOU NEED
 - Minecraft Java, purchased. Everyone needs their own.
 - A PC with at least 16 GB of memory and 5 GB of free space.
-- The file NEVERDAWN.zip, downloaded from the project page.
+- The file NEVERDAWN_1.0.1.zip, downloaded from the project page.
   DO NOT UNZIP IT.
 
 INSTALL (only once)
 1. Go to curseforge.com, download the CurseForge app and install it.
 2. Open it and choose Minecraft.
 3. Click "Create Custom Profile", then "Import".
-4. Pick NEVERDAWN.zip and wait until it is done.
+4. Pick NEVERDAWN_1.0.1.zip and wait until it is done.
 5. A warning mentions files that do not come from CurseForge:
    keep ALL files. Do not choose "CurseForge Files Only".
 6. CurseForge gear > Minecraft > Allocated Memory:
@@ -37,6 +37,8 @@ PLAYING WITH FRIENDS
 3. The waiting room opens: they invite their friends, then click "Start"
    when everyone is there.
 4. The intro, the opening and the jobs are chosen together.
+5. To talk to each other: press F9 once and choose your talk key.
+   Until you do, nobody can hear you.
 The game stays open as long as the host is playing.
 
 SOMETHING WRONG?
