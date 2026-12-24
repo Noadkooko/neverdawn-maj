@@ -3,6 +3,9 @@
 <h1 align="center">NEVERDAWN</h1>
 <p align="center"><b>The end of the world has a story. And you get to choose how it ends.</b><br>
 A zombie apocalypse modpack for Minecraft Java 1.20.1, solo or with friends, in English and French.</p>
+<h2 align="center"><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/1.0.1/NEVERDAWN_1.0.1.zip">⬇️ DOWNLOAD NEVERDAWN 1.0.1 (.zip, 522 MB)</a></h2>
+<p align="center">Do not unzip the file: import it into CurseForge. <a href="#install-the-game">Steps are here</a>.</p>
+
 <p align="center"><a href="#install-the-game">Install</a> · <a href="#updates">Updates</a> · <a href="#something-wrong">Something wrong?</a> · <a href="README.md">Français</a></p>
 
 > **Test version.** The pack is still being tested between friends, so expect a few bugs.
