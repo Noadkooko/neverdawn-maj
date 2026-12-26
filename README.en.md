@@ -3,7 +3,7 @@
 <h1 align="center">NEVERDAWN</h1>
 <p align="center"><b>The end of the world has a story. And you can build what comes next.</b><br>
 A zombie apocalypse modpack for Minecraft Java 1.20.1, solo or with friends, in English and French.</p>
-<h2 align="center"><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/1.1.0/NEVERDAWN_1.1.0.zip">DOWNLOAD NEVERDAWN 1.1.0 (.zip)</a></h2>
+<h2 align="center"><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/1.1.1/NEVERDAWN_1.1.1.zip">DOWNLOAD NEVERDAWN 1.1.1 (.zip)</a></h2>
 <p align="center">Do not unzip the file: import it into CurseForge. <a href="#installer">Steps are here</a>.<br>
 <a href="README.md">Lire cette page en français</a></p>
 
@@ -11,9 +11,11 @@ A zombie apocalypse modpack for Minecraft Java 1.20.1, solo or with friends, in 
 >
 > The screenshots were taken with the game in French. The game also plays in English.
 
-## New in 1.1.0
+## New in 1.1
 
 The biggest update so far, released on 26 December 2026.
+
+**In 1.1.1:** up to twice the frame rate facing a horde, worlds that open faster, and fixes.
 
 - **[Your town](#ville)**, started around your refuge and built from above
 - **[People to help](#habitants)**: thirty-six favours, ten stories and a Missions page
@@ -286,7 +288,7 @@ Three game modes and more than 90 settings: how many infected, how fast, loot, h
 
 You need **Minecraft Java** (purchased) and the **CurseForge** app.
 
-1. Download **`NEVERDAWN_1.1.0.zip`**: [click here](https://github.com/Noadkooko/neverdawn-maj/releases/download/1.1.0/NEVERDAWN_1.1.0.zip). **Do not unzip it.**
+1. Download **`NEVERDAWN_1.1.1.zip`**: [click here](https://github.com/Noadkooko/neverdawn-maj/releases/download/1.1.1/NEVERDAWN_1.1.1.zip). **Do not unzip it.**
 2. Open CurseForge, choose **Minecraft**, then **Create Custom Profile** and **Import**. Pick the file.
 3. CurseForge mentions files that do not come from CurseForge: **keep all files**. Do not choose "CurseForge Files Only", or the game will not work.
 4. In CurseForge settings (the gear), Minecraft section, set the memory: [see the table](#pc).
@@ -324,7 +326,7 @@ In your first world, the game asks whether your PC is small, medium or powerful,
 - The pack has mostly been tested by us. It has not run on many other PCs.
 - The new menu has not been tried with a controller yet.
 - A few buildings in your town, such as the school or the sawmill, are mostly decoration for now.
-- If you copy your world and open it under another folder name, the starter kit is given again and the armour you are wearing disappears. Keep the same name, or take your armour off first.
+- The very first item search, right after entering a world, can freeze the game for a few seconds.
 - At the edge of some towns, a row of trees can look too straight.
 
 To report a bug, say where you were and what you were doing, with a picture if you can.

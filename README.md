@@ -3,15 +3,17 @@
 <h1 align="center">NEVERDAWN</h1>
 <p align="center"><b>La fin du monde a une histoire. Et tu peux y bâtir la suite.</b><br>
 Un modpack d'apocalypse zombie pour Minecraft Java 1.20.1, seul ou entre amis, en français et en anglais.</p>
-<h2 align="center"><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/1.1.0/NEVERDAWN_1.1.0.zip">TÉLÉCHARGER NEVERDAWN 1.1.0 (.zip)</a></h2>
+<h2 align="center"><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/1.1.1/NEVERDAWN_1.1.1.zip">TÉLÉCHARGER NEVERDAWN 1.1.1 (.zip)</a></h2>
 <p align="center">Ne décompresse pas le fichier : importe-le dans CurseForge. <a href="#installer">Les étapes sont ici</a>.<br>
 <a href="README.en.md">Read this page in English</a></p>
 
 > **Version d'essai.** Le pack est encore testé entre amis : il peut rester des bugs. Ceux qu'on connaît sont [écrits plus bas](#problemes).
 
-## Nouveau dans la 1.1.0
+## Nouveau dans la 1.1
 
 La plus grosse mise à jour du pack, le 26 décembre 2026.
+
+**Dans la 1.1.1 :** jusqu'à deux fois plus d'images par seconde face à une horde, une entrée plus rapide dans un monde, et des corrections.
 
 - **[Ta ville](#ville)**, à fonder autour de ton refuge et à bâtir en vue du dessus
 - **[Des gens à aider](#habitants)** : trente-six services, dix histoires et une page Missions
@@ -284,7 +286,7 @@ Trois modes de jeu et plus de 90 réglages : le nombre d'infectés, leur vitesse
 
 Il te faut **Minecraft Java** (acheté) et l'appli **CurseForge**.
 
-1. Télécharge le fichier **`NEVERDAWN_1.1.0.zip`** : [clique ici](https://github.com/Noadkooko/neverdawn-maj/releases/download/1.1.0/NEVERDAWN_1.1.0.zip). **Ne le décompresse pas.**
+1. Télécharge le fichier **`NEVERDAWN_1.1.1.zip`** : [clique ici](https://github.com/Noadkooko/neverdawn-maj/releases/download/1.1.1/NEVERDAWN_1.1.1.zip). **Ne le décompresse pas.**
 2. Ouvre CurseForge, choisis **Minecraft**, puis **Create Custom Profile** et **Import**. Choisis le fichier.
 3. CurseForge parle de fichiers qui ne viennent pas de chez lui : **garde tous les fichiers**. Ne choisis pas « CurseForge Files Only », sinon le jeu ne marche pas.
 4. Dans les réglages de CurseForge (la roue dentée), partie Minecraft, règle la mémoire : [voir le tableau](#pc).
@@ -322,7 +324,7 @@ Dans ton premier monde, le jeu te demande si ton PC est petit, moyen ou puissant
 - Le pack a surtout été essayé par nous. Il a peu tourné sur d'autres PC.
 - Le nouveau menu n'a pas encore été essayé à la manette.
 - Quelques bâtiments de ta ville, comme l'école ou la scierie, servent surtout de décor pour l'instant.
-- Si tu copies ta partie et que tu l'ouvres sous un autre nom de dossier, le kit de départ est redonné et l'armure que tu portes disparaît. Garde le même nom, ou enlève ton armure avant.
+- La toute première recherche d'objet, juste après l'entrée dans un monde, peut figer le jeu quelques secondes.
 - Au bord de certaines villes, une rangée d'arbres peut paraître trop droite.
 
 Pour signaler un bug, dis où tu étais, ce que tu faisais, et joins une image si tu peux.
