@@ -1,16 +1,46 @@
 <p align="center"><img src="images/menu.jpg" alt="Le menu de NEVERDAWN : une plage au coucher du soleil, un cargo échoué, un feu de camp" width="100%"></p>
 
 <h1 align="center">NEVERDAWN</h1>
-<p align="center"><b>La fin du monde a une histoire. Et tu peux en choisir la fin.</b><br>
+<p align="center"><b>La fin du monde a une histoire. Et tu peux y bâtir la suite.</b><br>
 Un modpack d'apocalypse zombie pour Minecraft Java 1.20.1, seul ou entre amis, en français et en anglais.</p>
-<h2 align="center"><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/1.0.1/NEVERDAWN_1.0.1.zip">⬇️ TÉLÉCHARGER NEVERDAWN 1.0.1 (.zip, 522 Mo)</a></h2>
-<p align="center">Ne décompresse pas le fichier : importe-le dans CurseForge. <a href="#installer-le-jeu">Les étapes sont ici</a>.</p>
+<h2 align="center"><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/1.1.0/NEVERDAWN_1.1.0.zip">TÉLÉCHARGER NEVERDAWN 1.1.0 (.zip)</a></h2>
+<p align="center">Ne décompresse pas le fichier : importe-le dans CurseForge. <a href="#installer">Les étapes sont ici</a>.<br>
+<a href="README.en.md">Read this page in English</a></p>
 
-<p align="center"><a href="#installer-le-jeu">Installer</a> · <a href="#les-mises-à-jour">Mises à jour</a> · <a href="#un-problème-">Un problème ?</a> · <a href="README.en.md">English</a></p>
+> **Version d'essai.** Le pack est encore testé entre amis : il peut rester des bugs. Ceux qu'on connaît sont [écrits plus bas](#problemes).
 
-> **Version d'essai.** Le pack est encore testé entre amis : il peut rester des bugs.
+## Nouveau dans la 1.1.0
 
+La plus grosse mise à jour du pack, le 26 décembre 2026.
+
+- **[Ta ville](#ville)**, à fonder autour de ton refuge et à bâtir en vue du dessus
+- **[Des gens à aider](#habitants)** : trente-six services, dix histoires et une page Missions
+- **[Le Havre, La Casse et les villes sûres](#lieux)**
+- **[Douze défenses et douze infectés recherchés](#combats)**
+- **[Cinq races de chiens](#chien)**, avec des ordres, des niveaux et des sacoches
+- **[Le voyage rapide](#voyage)**, à pied, d'un relais à l'autre
+- **[Un seul menu](#menu)** pour la carte, les missions, les compétences et ton état
+- **[Le vote à plusieurs](#plusieurs)** dans les discussions, et les clans
+
+La liste complète est dans le jeu, écran « Nouveautés », et en résumé sur [la page de la version](https://github.com/Noadkooko/neverdawn-maj/releases/tag/1.1.0).
+
+## Sommaire
+
+| Découvrir | Jouer | Pratique |
+|---|---|---|
+| [Le dernier bulletin](#histoire) | [Combats, hordes et pièges](#combats) | [Installer](#installer) |
+| [Ce qui rend le pack différent](#different) | [Ton chien](#chien) | [Mettre à jour](#maj) |
+| [Ta ville](#ville) | [Voyager](#voyage) | [Quel PC ?](#pc) |
+| [Les habitants et leurs quêtes](#habitants) | [Survivre](#survie) | [Problèmes connus](#problemes) |
+| [Les lieux](#lieux) | [Un seul menu](#menu) | [Questions fréquentes](#questions) |
+| | [À plusieurs](#plusieurs) | [Merci](#merci) |
+| | [Ta partie, tes réglages](#reglages) | |
+
+<a name="histoire"></a>
 ## Le dernier bulletin
+
+<p align="center"><img src="images/rue_crepuscule.jpg" alt="Une rue déserte au coucher du soleil" width="100%"><br>
+<sub>Photo prise en jeu, avec shaders.</sub></p>
 
 Une radio grésille dans une maison vide. Une voix de femme, très calme, lit le même message en boucle depuis des semaines.
 
@@ -18,150 +48,318 @@ Une radio grésille dans une maison vide. Une voix de femme, très calme, lit le
 
 Les centres sont vides. Les lits de camp y sont encore, en rangées. Et ceux qui avaient reçu le traitement marchent dehors.
 
-Tu n'étais pas là pour comprendre. Tu te réveilles après : couché dans un car renversé, au fond d'un abri dont le générateur rend l'âme, près d'un feu de camp où c'est ton tour de garde, ou à l'arrière d'un convoi qui n'arrivera pas. À toi de trouver qui a menti, et pourquoi.
+<p align="center"><img src="images/bulletin.jpg" alt="L'intro du jeu : une présentatrice lit le bulletin sur un vieux téléviseur" width="85%"></p>
 
-**Il y a trois fins.** Aucune n'est obligatoire : si tu préfères fouiller, bâtir et tenir la nuit, le monde continue sans toi pour le sauver.
+Tu n'étais pas là pour comprendre. À toi de trouver qui a menti, et pourquoi. **Il y a trois fins, et c'est toi qui choisis.** Rien n'est obligatoire : si tu préfères fouiller, bâtir et tenir la nuit, le monde continue.
 
-<p align="center"><img src="images/28_ville_aube.jpg" width="100%" alt="Une ville rendue à la nature, au lever du soleil."><br><em>Une ville rendue à la nature, au lever du soleil.</em></p>
+<a name="different"></a>
+## Ce qui rend le pack différent
 
-<table>
-<tr><td width="50%"><img src="images/01_rue_crepuscule.jpg" alt="Une rue abandonnée au coucher du soleil : la végétation a repris les trottoirs."><br><em>Une rue abandonnée au coucher du soleil : la végétation a repris les trottoirs.</em></td><td width="50%"><img src="images/27_grande_ville_aube.jpg" alt="Une grande ville au lever du jour, noyée dans la brume."><br><em>Une grande ville au lever du jour, noyée dans la brume.</em></td></tr>
-<tr><td width="50%"><img src="images/02_village.jpg" alt="Les toits d'un village français, son château d'eau et ses jardins envahis."><br><em>Les toits d'un village français, son château d'eau et ses jardins envahis.</em></td><td width="50%"><img src="images/30_hameau_aube.jpg" alt="Un hameau au milieu des herbes hautes, au lever du soleil."><br><em>Un hameau au milieu des herbes hautes, au lever du soleil.</em></td></tr>
-</table>
+- **Une histoire qui a une fin.** Une enquête, des choix et trois fins. Le monde reste ouvert après.
+- **Ton cadavre se relève.** Il a ton visage, ton armure et ton arme. Pour reprendre tes affaires, il faut l'abattre. Si tu l'abandonnes trop longtemps, il devient un boss.
+- **Une ville à toi.** Tu la dessines en vue du dessus, des survivants viennent y vivre, et tu la défends.
+- **Des gens, pas seulement des zombies.** Des villes habitées, des marchands, des services à rendre. On se souvient de ce que tu fais.
+- **Des boss qui étaient quelqu'un.** Treize, chacun avec un passé, un lieu et une façon d'être battu. Puis le Premier, tout au bout.
+- **Un chien qui apprend.** Il te suit, garde ta maison, porte tes affaires et répond au sifflet.
+- **Un monde sans fin**, avec des villes et des lieux construits pour ce pack.
+- **Tout se règle**, de la balade tranquille au cauchemar.
 
-## Tu meurs ? Il se relève.
+<p align="center"><img src="images/cadavre.jpg" alt="Ton cadavre relevé, debout au milieu de la rue avec ton équipement" width="85%"><br>
+<sub>Photo prise en jeu, avec shaders.</sub></p>
 
-Ici, on ne ramasse pas ses affaires sur un petit tas. **Ton cadavre se remet debout, avec ton visage, ton armure et ton arme.** Pour tout récupérer, il faut l'abattre.
+Le 23 décembre 2026, on a lu les pages de dix autres modpacks zombie connus. On n'en a trouvé aucun qui annonce à la fois une histoire terminée, plusieurs fins et des boss avec leur propre lieu. Beaucoup sont très bons, et ils font d'autres choses que nous. C'est ce mélange-là qu'on voulait jouer.
 
-Et plus tu traînes, plus il devient fort. Si tu l'abandonnes vraiment longtemps, il cesse d'être un simple infecté. Il devient un boss. *Toi*, en pire.
+---
 
-<p align="center"><img src="images/24_cadavre_zombie.jpg" width="100%" alt="Après une mort, le joueur se relève en infecté, avec son équipement sur le dos."><br><em>Après une mort, le joueur se relève en infecté, avec son équipement sur le dos.</em></p>
+<a name="ville"></a>
+## Ta ville
 
-## Des monstres qui étaient quelqu'un
+> Nouveau dans la 1.1.0. Facultatif : sans charte, rien ne change dans ta partie.
 
-Treize boss, chacun avec son lieu, ses attaques et sa façon d'être battu. En voici quelques-uns :
+<p align="center"><img src="images/ville.jpg" alt="La ville vue du dessus : des maisons, un champ, une cantine et des chemins, avec le nombre de lits au-dessus des logements" width="100%"></p>
+
+Accroche une charte près du fanal de ton refuge, et ta ville est fondée. Elle peut grandir en cinq paliers, de l'abri à la ville franche. Tu peux t'arrêter à celui que tu veux.
+
+**Bâtir.** Tu choisis un bâtiment et son modèle, tu vois l'aperçu sur la vraie ville, tu poses. Tes habitants font les travaux. Toi, tu apportes les matériaux.
+
+**Relier.** Routes en terre, gravier, planches, pavés ou goudron. Le bouton « Relier tout » trace les chemins, du portail à chaque porte.
+
+**Vivre.** Des lits, des repas, de l'eau, des soins. Chacun peut tenir un poste. Si les vivres manquent, des gens finissent par partir.
+
+**Tenir.** Un mur, des gardes qui font leur ronde et une consigne pour les nuits de horde. Le matin, un bilan te dit ce qui a tenu.
+
+<p align="center"><img src="images/ville_rue.jpg" alt="Le centre d'une petite ville : un champ et son tracteur, une cantine, des maisons aux toits de tuiles" width="100%"></p>
+
+<details>
+<summary><b>Tout ce que tu peux faire dans ta ville</b></summary>
+
+- Trente-huit sortes de bâtiments, avec plusieurs modèles de chaque
+- Deux améliorations par bâtiment
+- Déplacer un bâtiment gratuitement, avec ce qu'il contient
+- Détruire un bâtiment : une partie des matériaux revient, et le contenu est gardé en caisse juste à côté
+- Un mur d'enceinte de cinq styles et quatre niveaux, à bâtir côté par côté
+- Trente décorations, du banc au lampadaire, et six coins tout prêts : square, arrêt de bus, coin du feu…
+- Un panneau des clés, qui montre qui dort où
+- Une page pour le courant produit et le courant utilisé
+- L'hiver, les champs donnent moins. Le jeu te prévient à temps
+- Quelqu'un à la porte ? Examine, questionne, puis décide. Au moindre doute, il y a la quarantaine : une morsure se cache
+- Des marchands peuvent venir tenir un étal chez toi
+- Une petite ville tombée peut devenir la tienne *(monde neuf)*
+
+</details>
+
+<p align="center"><img src="images/gardes.jpg" alt="La page Défense : quatre gardes en service et trois consignes possibles pendant une horde" width="80%"></p>
+
+<a name="habitants"></a>
+## Les habitants et leurs quêtes
+
+Il manque six boîtes dans la réserve. Quelqu'un rêve toujours du même tiroir, dans son ancienne maison. Dans les villes habitées, on te demande de l'aide, et on te dit pourquoi.
+
+<p align="center"><img src="images/dialogue.jpg" alt="Anatole, aubergiste du Havre, demande de trouver qui vide la réserve" width="100%"></p>
+
+- **Trente-six services** à rendre et **dix histoires** en plusieurs étapes, avec des choix
+- Un signe au-dessus de la tête montre qui a besoin de toi
+- **On se souvient de toi.** Cinq niveaux de confiance, à gagner ville par ville
+- Plus on te connaît, plus les étals sont garnis. Même sans réputation, un peu de tout est en vente
+- Au bureau des arrivants, tu peux offrir un lit à quelqu'un
+
+La page Missions réunit tout ce qu'on t'a demandé. Suis une mission, et elle reste affichée pendant que tu marches.
+
+<p align="center"><img src="images/missions.jpg" alt="La page Missions : l'enquête sur la réserve, ses étapes, sa récompense et la zone à fouiller" width="85%"></p>
+
+<p align="center"><img src="images/feu_de_camp.jpg" alt="Des survivants assis autour du feu, un chien à côté" width="85%"><br>
+<sub>Photo prise en jeu, avec shaders.</sub></p>
+
+À côté, le grand livre de quêtes compte plus de 1 300 quêtes. Il te guide depuis ton premier jour.
+
+<a name="lieux"></a>
+## Les lieux
+
+**Le Havre** est un stade où des gens se sont enfermés pour vivre. On y dort à l'abri, on y mange chaud une fois par jour, on y achète et on y trouve du travail. Une seule règle : ni casse, ni vol.
+
+<p align="center"><img src="images/havre.jpg" alt="Une allée du Havre : des lampes, des cuisines en brique et deux habitants" width="100%"></p>
+
+- **Quatre villes sûres** : une gare, un pont, des toits et un barrage. Il y en a au moins deux par monde *(monde neuf)*
+- **La Casse** : des bandits installés dans une casse automobile. Ils ne t'attaquent pas. Ils paient la chasse aux infectés, au poids. Tu travailles avec eux, ou pas *(monde neuf)*
+- **Jusqu'à cinq petites villes détruites** à reprendre *(monde neuf)*
+- **Le Dernier Tapis** : un casino que des survivants ont remis en marche. Roulette, blackjack, machines à sous, et une chambre forte au sous-sol
+- **Et tout le reste** : une centrale, un château, des bases militaires, un zoo, un parc d'attractions, un paquebot…
+
+| <img src="images/casino.jpg" alt="Le Dernier Tapis"><br>Le Dernier Tapis | <img src="images/casino_salle.jpg" alt="La grande salle du casino"><br>La grande salle du casino |
+|---|---|
+| <img src="images/centrale.jpg" alt="La centrale"><br>La centrale | <img src="images/chateau.jpg" alt="Le château"><br>Le château |
+| <img src="images/paquebot.jpg" alt="Le paquebot"><br>Le paquebot | <img src="images/base_aerienne.jpg" alt="La base aérienne"><br>La base aérienne |
+| <img src="images/parc.jpg" alt="Le parc d'attractions"><br>Le parc d'attractions | <img src="images/zoo.jpg" alt="Le zoo"><br>Le zoo |
+
+<p align="center"><sub>Photos prises en jeu, avec shaders.</sub></p>
+
+Plus de 400 lieux ont été remeublés et redécorés pour cette version. Le danger se mérite : les endroits les plus riches sont plus loin, mieux cachés et mieux gardés.
+
+**Portes et coffres verrouillés.** Une épingle, un peu de patience, et ça s'ouvre. Si l'épingle casse, elle fait du bruit. Et le bruit attire.
+
+<p align="center"><img src="images/serrure.jpg" alt="Le crochetage d'un cadenas, avec quatre sortes d'épingles" width="60%"></p>
+
+**Cartes annotées.** Au fond d'un tiroir ou d'une boîte à gants, on trouve parfois une carte griffonnée à la main. Elle mène à une vraie cache.
+
+---
+
+<a name="combats"></a>
+## Combats, hordes et pièges
+
+**Les hordes préviennent.** Tu as deux jours pour te préparer. Si tu es loin de ta base ce soir-là, elles viennent te chercher, toi.
+
+<p align="center"><img src="images/horde.jpg" alt="Une horde remonte une rue en pleine nuit, entre les feux" width="100%"><br>
+<sub>Photo prise en jeu, avec shaders.</sub></p>
+
+**L'établi de défense** réunit douze fabrications : fosses à pieux, conserves qui alertent, pièges à loup, leurres, traînées d'essence, troncs suspendus, barbelé électrique… Le plan de défense montre tes pièges vus du dessus, ceux qui sont à refaire, et de quel côté la dernière horde est venue.
+
+<p align="center"><img src="images/plan_defense.jpg" alt="Le plan de défense : chaque piège sur le vrai terrain, avec ceux qui sont à refaire en rouge" width="100%"></p>
+
+<p align="center"><img src="images/etabli_defense.jpg" alt="L'établi de défense, ouvert sur la fosse à pieux" width="70%"></p>
+
+**Les infectés recherchés.** Douze affiches, douze histoires. Des indices sur place te disent comment t'y prendre. À la clé, une prime et un trophée.
+
+**Treize boss.** En voici cinq :
 
 | | |
 |---|---|
 | **La Veilleuse** | Infirmière de nuit. Elle a fait les piqûres, puis elle en a reçu une. Elle continue sa ronde entre les lits. |
 | **Le Scaphandrier** | Il nettoie encore les vitres du grand aquarium. Dans l'eau, tu ne peux presque rien contre lui : il faut vider le bassin. |
 | **Le Bonimenteur** | Au parc d'attractions, il annonce ses coups dans son mégaphone. Écoute bien, et remets le courant au bon moment. |
-| **La Guetteuse** | Une seule humaine, en haut de la station de ski, avec un fusil à lunette. Cherche le reflet avant le tir. |
-| **Le Meneur** | Lui, c'est toi qui l'appelles, en tournant une sirène à manivelle en pleine nuit. Tu l'auras voulu. |
+| **La Guetteuse** | Une humaine, en haut de la station de ski, avec un fusil à lunette. Cherche le reflet avant le tir. |
+| **Le Meneur** | Lui, c'est toi qui l'appelles, en tournant une sirène à manivelle en pleine nuit. |
+
+<p align="center"><img src="images/veilleuse.jpg" alt="La Veilleuse, entre les lits du gymnase" width="85%"><br>
+<sub>Photo prise en jeu, avec shaders.</sub></p>
 
 Tout au bout de l'histoire attend **le Premier**. On ne t'en dit pas plus.
 
-Chaque victoire laisse un trophée à exposer chez toi, et de quoi fabriquer un objet unique.
+**Tu meurs ? Il se relève.** Ton cadavre se remet debout avec tout ce que tu portais. Plus tu traînes, plus il devient fort. Le menu pause a un bouton « Où est mon corps ? ».
 
-<p align="center"><img src="images/19_boss_le_premier.jpg" width="100%" alt="Le Premier, enchaîné au fond de son cratère."><br><em>Le Premier, enchaîné au fond de son cratère.</em></p>
+<a name="chien"></a>
+## Ton chien
 
-<table>
-<tr><td width="50%"><img src="images/20_boss_percepteur.jpg" alt="Le Percepteur dans sa loge, fusil à la main."><br><em>Le Percepteur dans sa loge, fusil à la main.</em></td><td width="50%"><img src="images/21_boss_veilleuse.jpg" alt="La Veilleuse, dans la salle de sport changée en hôpital de fortune."><br><em>La Veilleuse, dans la salle de sport changée en hôpital de fortune.</em></td></tr>
-</table>
+Berger, molosse, chien de chasse, chien de police ou bâtard. Tu peux en avoir trois.
 
-## Un monde à fouiller, pas un décor
+<p align="center"><img src="images/chiens.jpg" alt="Trois chiens assis dans l'herbe" width="80%"></p>
 
-- **Des villes, des villages et des lieux perdus**, dans un monde sans fin : une centrale, un château, des bases militaires, un zoo, des thermes sous la neige, un festival abandonné, un pétrolier brisé en deux au large
-- **Le danger se mérite** : les endroits les plus riches sont plus loin, mieux cachés et mieux gardés
-- **Le Dernier Tapis**, un casino géant que des survivants ont remis en marche. Roulette, blackjack, machines à sous, dés menteurs, combats de rats, et une chambre forte au sous-sol que personne n'a réussi à ouvrir
-- **Seulement des infectés** : pas de creeper ni de squelette pour casser l'ambiance
+Garde la touche du sifflet enfoncée, et une roue s'ouvre : suis-moi, attends, garde cet endroit, attaque, rentre à la maison. S'il est loin, il fait vraiment le chemin jusqu'à toi.
 
-<p align="center"><img src="images/04_centrale_couchant.jpg" width="100%" alt="Les tours de la centrale nucléaire au couchant ; l'une d'elles s'est effondrée."><br><em>Les tours de la centrale nucléaire au couchant ; l'une d'elles s'est effondrée.</em></p>
+<p align="center"><img src="images/chien_roue.jpg" alt="La roue d'ordres du chien" width="80%"></p>
 
-<table>
-<tr><td width="50%"><img src="images/06_chateau.jpg" alt="Un château fort sur sa butte, au milieu d'une forêt de grands sapins."><br><em>Un château fort sur sa butte, au milieu d'une forêt de grands sapins.</em></td><td width="50%"><img src="images/13_paquebot.jpg" alt="Un paquebot à la dérive au coucher du soleil."><br><em>Un paquebot à la dérive au coucher du soleil.</em></td></tr>
-<tr><td width="50%"><img src="images/14_plateforme.jpg" alt="Une plateforme pétrolière au large, vue au ras de l'eau."><br><em>Une plateforme pétrolière au large, vue au ras de l'eau.</em></td><td width="50%"><img src="images/07_casino_facade.jpg" alt="Le casino « Le Dernier Tapis » à la tombée de la nuit : la moitié de l'enseigne brille encore."><br><em>Le casino « Le Dernier Tapis » à la tombée de la nuit : la moitié de l'enseigne brille encore.</em></td></tr>
-<tr><td width="50%"><img src="images/08_casino_salle.jpg" alt="La salle de jeu du casino : tables, piano et néons encore allumés."><br><em>La salle de jeu du casino : tables, piano et néons encore allumés.</em></td><td width="50%"><img src="images/10_parc_attractions.jpg" alt="Un parc d'attractions dans la brume : grande roue, manèges et parking plein."><br><em>Un parc d'attractions dans la brume : grande roue, manèges et parking plein.</em></td></tr>
-<tr><td width="50%"><img src="images/11_zoo.jpg" alt="Le zoo et ses enclos, vus du ciel."><br><em>Le zoo et ses enclos, vus du ciel.</em></td><td width="50%"><img src="images/12_base_aerienne.jpg" alt="La base aérienne interdite : un avion abandonné sur la piste, hangars camouflés et zone clôturée."><br><em>La base aérienne interdite : un avion abandonné sur la piste, hangars camouflés et zone clôturée.</em></td></tr>
-</table>
+Il a douze niveaux et quatre branches à apprendre : costaud, crocs, flair, porteur. Il peut porter des sacoches et aller les vider dans un coffre. Il a aussi sa maison : ta ville, ton refuge ou ton lit.
 
-## La nuit où ils viennent
+<p align="center"><img src="images/chien_fiche.jpg" alt="La fiche de Milo, chien de chasse : sa santé, son équipement et ses compétences" width="100%"></p>
 
-Les hordes préviennent. Tu as deux jours pour clouer des planches, poser des pièges et compter tes balles. Si tu es loin de ta base ce soir-là, elles ne perdent pas leur temps avec tes murs : elles viennent te chercher, toi.
+S'il meurt, ses sacoches restent sur place, marquées sur la carte. Tu ne veux pas de ça ? Un réglage fait qu'il se relève toujours.
 
-Pas envie ? Un réglage, et il n'y a plus de horde.
+<a name="voyage"></a>
+## Voyager
 
-<p align="center"><img src="images/22_horde_nuit.jpg" width="100%" alt="Une horde remonte la rue en pleine nuit, entre les feux."><br><em>Une horde remonte la rue en pleine nuit, entre les feux.</em></p>
+Tu fabriques un **relais de route**, tu le poses, tu lui donnes un nom. Ensuite, tu vas d'un relais connu à un autre en quelques secondes. Ce n'est pas de la magie : on te voit marcher, avec ta vraie tenue et tes amis.
 
-## Qui étais-tu, avant ?
+<p align="center"><img src="images/voyage.jpg" alt="Quatre joueurs marchent sur un sentier vers un relais de route" width="100%"></p>
 
-- **12 métiers** : infirmier, pompier, cambrioleur, garde-chasse… Chacun a ses forces, sa faiblesse et ce qu'il avait dans les poches
-- **79 modules** à monter sur tes armes et tes protections, à la place des livres d'enchantement : manche rallongé, lame dentelée et bien d'autres
-- **Un arbre de compétences où il faut choisir** : même en battant tous les boss, tu ne pourras pas tout prendre
-- **Un refuge à faire grandir**, avec des survivants qui ont un nom et un métier. Ils peuvent mourir. Vraiment
-- **Un chien.** Évidemment
-- **Plus de 1 300 quêtes**, dans un livre dessiné page par page, qui change quand tu avances
+- **Trois trajets d'affilée**, puis il faut dormir ou manger chaud
+- La route tourne parfois mal, surtout la nuit
+- Les villes habitées, le casino et d'autres lieux vivants ont leur propre relais
+- De vieux relais abîmés attendent au bord des routes. Ils se réparent
 
-<p align="center"><img src="images/23_feu_de_camp.jpg" width="100%" alt="Trois survivants et le chien autour du feu, à la tombée de la nuit."><br><em>Trois survivants et le chien autour du feu, à la tombée de la nuit.</em></p>
+<p align="center"><img src="images/relais.jpg" alt="Les cinq styles de relais : survivants, sentier, ville, secte et militaire" width="100%"></p>
+<p align="center"><img src="images/relais_carte.jpg" alt="La carte d'un relais : la distance, les forces, la faim et la soif du trajet" width="70%"></p>
 
-<table>
-<tr><td width="50%"><img src="images/17_refuge.jpg" alt="Un entrepôt clôturé, un des lieux où installer son refuge."><br><em>Un entrepôt clôturé, un des lieux où installer son refuge.</em></td><td width="50%"><img src="images/15_village_marche.jpg" alt="Le village-marché fortifié des survivants, au pied des collines."><br><em>Le village-marché fortifié des survivants, au pied des collines.</em></td></tr>
-</table>
+<a name="survie"></a>
+## Survivre
 
-<p align="center"><img src="images/31_livre_de_quetes.jpg" width="100%" alt="Le livre de quêtes, ici la page des jeux du casino."><br><em>Le livre de quêtes, ici la page des jeux du casino.</em></p>
+Tu choisis d'abord où tu te réveilles : un abri dont le courant vient de lâcher, un camp où c'est ton tour de garde, un bus couché sur la route, ou un convoi. Tu peux aussi commencer sans histoire.
 
-## C'est ta partie
+<p align="center"><img src="images/debuts.jpg" alt="Le choix du début : l'abri, le camp ou le dernier bus" width="70%"></p>
 
-Trois modes de jeu et plus de 70 réglages : le nombre d'infectés, leur vitesse, le butin, les hordes, les boss, l'expérience. La chaleur, le froid et la soif t'embêtent ? Coupe-les. Envie d'un défi idiot ? Le bouton « Aléatoire » tire tout au sort, et un code permet de donner la même partie à un ami.
+Puis tu choisis qui tu étais avant. **Douze métiers**, chacun avec ses forces, sa faiblesse et son matériel.
 
-<p align="center"><img src="images/25_reglages_partie.jpg" width="100%" alt="Les réglages de la partie, choisis à la création du monde."><br><em>Les réglages de la partie, choisis à la création du monde.</em></p>
+<p align="center"><img src="images/metiers.jpg" alt="Le choix du métier, ouvert sur le pompier" width="75%"></p>
 
-<table>
-<tr><td width="50%"><img src="images/26_choix_metier.jpg" alt="Le choix du métier : avantages, faiblesse, savoir-faire et kit de départ."><br><em>Le choix du métier : avantages, faiblesse, savoir-faire et kit de départ.</em></td></tr>
-</table>
+- **La faim, la soif, le chaud, le froid** et les saisons comptent. Un toit protège de la chaleur
+- **Chaque partie du corps** se blesse et se soigne à part. Une jambe touchée te ralentit
+- **79 modules** à monter sur tes armes et tes protections, à la place des livres d'enchantement
+- **Des arbres de compétences.** Dans celui de ton parcours, il faut choisir : les points sont comptés. Un réglage peut enlever la limite
 
-## Ce qui change par rapport aux autres packs zombie
+<p align="center"><img src="images/etat.jpg" alt="La page État : le corps du personnage, avec la jambe gauche à soigner" width="85%"></p>
 
-| Souvent, ailleurs | Dans NEVERDAWN |
-|---|---|
-| On survit, encore et encore | Une enquête, des choix et trois vraies fins |
-| La même ville, à l'infini | Des villes et des lieux construits un par un pour ce pack |
-| Des zombies, puis d'autres zombies | Des boss qui ont un passé, et ton propre cadavre à affronter |
-| On apparaît dans un champ, sans rien | Quatre réveils mis en scène, un métier et son matériel |
-| Une difficulté pour tout le monde | Tout se règle, de la balade au cauchemar |
+<a name="menu"></a>
+## Un seul menu
 
-## Jouer entre amis
+Appuie sur **O**. Inventaire, carte, missions, quêtes, compétences, état, carnet et ta ville : tout est au même endroit, avec les mêmes touches. Un lieu que tu ne connais pas reste une carte papier jusqu'à ta visite.
 
-Tout se fait seul ou à plusieurs. L'hôte crée la partie, ouvre la salle d'attente, invite ses amis, puis tout le monde regarde l'intro, choisit son métier et se réveille en même temps. On peut aussi rejoindre plus tard, et relever un ami à terre.
+<p align="center"><img src="images/carte.jpg" alt="La carte du monde dans le grand menu, ouverte sur Le Havre" width="85%"></p>
+
+Tu préfères les anciens écrans ? Une case du carnet les remet. Et un écran « Nouveautés » te montre ce qui change à chaque grande version.
+
+<a name="plusieurs"></a>
+## À plusieurs
+
+Tout se fait seul ou entre amis. L'hôte crée la partie, ouvre la salle d'attente et invite. Tout le monde regarde l'intro, choisit son métier et se réveille en même temps. On peut aussi rejoindre plus tard, et relever un ami à terre.
+
+- **On décide ensemble.** Dans une discussion, chacun vote pour la réponse
+- **Un service se partage**, et chaque participant touche sa prime
+- **Fonde un clan**, avec des rangs, des votes et jusqu'à trois villes
+- Chaque joueur peut avoir sa maison dans la ville
+
+<p align="center"><img src="images/vote.jpg" alt="Une discussion à quatre joueurs : il manque encore une voix pour choisir la réponse" width="100%"></p>
+
+<a name="reglages"></a>
+## Ta partie, tes réglages
+
+Trois modes de jeu et plus de 90 réglages : le nombre d'infectés, leur vitesse, le butin, les hordes, les boss, l'expérience, ton chien, les pièges.
+
+- La chaleur, le froid ou la soif t'embêtent ? Coupe-les
+- Pas envie de hordes ? Un réglage, et il n'y en a plus
+- Envie d'un défi ? Une seule vie, ou le bouton « Aléatoire » qui tire tout au sort
+- Un code permet de donner la même partie à un ami
 
 ---
 
-## Installer le jeu
+<a name="installer"></a>
+## Installer
 
-Il te faut **Minecraft Java** (acheté), l'appli **CurseForge**, 5 Go libres et au moins 16 Go de mémoire.
+Il te faut **Minecraft Java** (acheté) et l'appli **CurseForge**.
 
-1. Télécharge le fichier **`NEVERDAWN_1.0.1.zip`** : [clique ici](https://github.com/Noadkooko/neverdawn-maj/releases/download/1.0.1/NEVERDAWN_1.0.1.zip). **Ne le décompresse pas.**
+1. Télécharge le fichier **`NEVERDAWN_1.1.0.zip`** : [clique ici](https://github.com/Noadkooko/neverdawn-maj/releases/download/1.1.0/NEVERDAWN_1.1.0.zip). **Ne le décompresse pas.**
 2. Ouvre CurseForge, choisis **Minecraft**, puis **Create Custom Profile** et **Import**. Choisis le fichier.
 3. CurseForge parle de fichiers qui ne viennent pas de chez lui : **garde tous les fichiers**. Ne choisis pas « CurseForge Files Only », sinon le jeu ne marche pas.
-4. Dans les réglages de CurseForge (la roue dentée), partie Minecraft, mets la mémoire à **8 Go** (PC de 16 Go) ou **10 Go** (PC de 32 Go).
+4. Dans les réglages de CurseForge (la roue dentée), partie Minecraft, règle la mémoire : [voir le tableau](#pc).
 5. Clique sur **Play**. La première ouverture dure plusieurs minutes, même si rien ne semble bouger : ne ferme pas la fenêtre.
 
 Tout est repris pas à pas dans [INSTALLATION.txt](INSTALLATION.txt).
 
-## Les mises à jour
+<a name="maj"></a>
+## Mettre à jour
 
-**Tu n'installes le zip qu'une seule fois.** Ensuite, tu lances le jeu comme d'habitude depuis CurseForge et il se débrouille :
+**Tu n'installes le zip qu'une seule fois.** Ensuite, tu lances le jeu comme d'habitude :
 
 1. Au démarrage, il regarde ici s'il y a du nouveau.
-2. S'il y en a, il télécharge **seulement ce qui a changé** et l'installe, avant l'ouverture du menu.
+2. S'il y en a, il télécharge **seulement ce qui a changé**, avant l'ouverture du menu.
 3. Le jeu continue de s'ouvrir normalement, à jour.
 
-Tes mondes, tes touches et tes réglages ne sont pas touchés. Sans internet, le jeu s'ouvre quand même avec la version que tu as. Si une nouvelle version sort pendant que vous jouez, fermez tous le jeu et relancez-le : tout le monde doit avoir la même version pour jouer ensemble.
+Tes mondes et tes touches ne bougent pas. Une grande version peut changer quelques réglages du pack : les anciens sont gardés dans le dossier `noa_maj/anciens`. Si le téléchargement coupe, relance le jeu, il reprend. Sans internet, le jeu s'ouvre avec la version que tu as déjà. Pour jouer ensemble, tout le monde doit avoir la même version : en cas de doute, fermez tous le jeu et relancez-le.
 
-## Un problème ?
+**Ton monde de la 1.0.1 reste jouable.** Ta ville, Le Havre, les quêtes des habitants, les pièges, le chien et le voyage y marchent aussi. Les villes sûres, La Casse, les villes à reprendre et les nouvelles routes demandent un monde neuf.
+
+<a name="pc"></a>
+## Quel PC ?
+
+| | |
+|---|---|
+| **Mémoire du PC** | 16 Go au moins |
+| **Mémoire à donner au jeu** | 8 Go sur un PC de 16 Go, 10 Go sur un PC de 32 Go |
+| **Place libre** | 5 Go |
+
+Dans ton premier monde, le jeu te demande si ton PC est petit, moyen ou puissant, et s'adapte. Si ça rame encore, coupe les shaders. On n'a pas encore essayé assez de PC pour conseiller une carte graphique.
+
+<a name="problemes"></a>
+## Problèmes connus
+
+- Le pack a surtout été essayé par nous. Il a peu tourné sur d'autres PC.
+- Le nouveau menu n'a pas encore été essayé à la manette.
+- Quelques bâtiments de ta ville, comme l'école ou la scierie, servent surtout de décor pour l'instant.
+- Si tu copies ta partie et que tu l'ouvres sous un autre nom de dossier, le kit de départ est redonné et l'armure que tu portes disparaît. Garde le même nom, ou enlève ton armure avant.
+- Au bord de certaines villes, une rangée d'arbres peut paraître trop droite.
+
+Pour signaler un bug, dis où tu étais, ce que tu faisais, et joins une image si tu peux.
+
+<a name="questions"></a>
+## Questions fréquentes
 
 | Ce qui se passe | Quoi faire |
 |---|---|
 | CurseForge refuse le fichier | Vérifie que c'est bien le `.zip`, entier et pas décompressé, puis recommence l'import |
-| Le jeu se ferme au démarrage | Vérifie la mémoire (étape 4), et que tu as gardé tous les fichiers (étape 3) |
-| Ça rame | Dans un monde, choisis « petit PC » dans la discussion, puis coupe les shaders |
+| Le jeu se ferme au démarrage | Vérifie la mémoire, et que tu as gardé tous les fichiers (étape 3) |
+| Ça rame | Choisis « petit PC », puis coupe les shaders |
 | L'écran devient flou | Ton personnage a soif : bois |
-| Impossible de rejoindre un ami | Fermez et relancez tous les deux le jeu pour avoir la même version, et vérifiez que vous êtes amis dans Essential (menu Extras, bouton Amis) |
+| Impossible de rejoindre un ami | Fermez et relancez tous les deux le jeu, et vérifiez que vous êtes amis dans Essential (menu Extras, bouton Amis) |
+| Personne ne m'entend parler | Appuie une première fois sur F9 et choisis ta touche pour parler |
+| Je peux ajouter ou enlever un mod ? | Non : tu ne pourrais plus rejoindre tes amis |
 
-Pour signaler un bug, dis où tu étais, ce que tu faisais, et joins une image si tu peux.
-
+<a name="merci"></a>
 ## Merci
 
-NEVERDAWN est un projet personnel de **Noadkoko**, fait pour jouer entre amis. Il part du modpack **DeceasedCraft** et réunit près de 300 mods : leurs auteurs ont fait un travail énorme, et leurs créations leur appartiennent. Le monde, l'histoire, les quêtes, les boss, les modules et le casino ont été créés pour ce pack.
+NEVERDAWN est un projet personnel de **Noadkoko**, fait pour jouer entre amis. Il part du modpack **DeceasedCraft** et réunit près de 300 mods. Leurs auteurs ont fait un travail énorme, et leurs créations leur appartiennent.
+
+Ont été créés pour ce pack : les villes et les lieux, l'histoire, les quêtes, les boss, les modules, le casino, le menu, la ville à bâtir, les pièges, le chien et le voyage.
+
+<details>
+<summary><b>Tous les mods et leurs auteurs</b></summary>
+
+Advancement Plaques (Grend\_G) · AI Improvements (QueenOfMissiles) · AllTheLeaks (Memory Leak Fix) (Uncandango) · Almanac Lib (frikinjay) · Alternate Current (SpaceWalkerRS) · AlwaysEat (suppergerrie2) · Animal Pens (BONNe1704) · Another Furniture (Starfish\_Studios) · Apocalypse Now - Post Apocalyptic Arsenal (JPZamps) · Apocalypse Patches (jeducklet) · Apothic Attributes (Shadows\_of\_Fire) · AppleSkin (squeek502) · Architectury API (shedaniel) · Armor Points ++ (Cheos) · Armor Set Bonuses (SpaceCat\_97) · Artifacts (ochotonida) · Atlas Lib (smileycorp) · AttributeFix (DarkhaxDev) · BadOptimizations (thosea) · BaguetteLib (Project8gbDeRam) · Balm (BlayTheNinth) · Bee Fix (MacTso) · Better Advancements (way2muchnoise) · Better Biome Reblend (Cartrigger) · Better Combat (daedelus\_dev) · Better Compatibility Checker (Gaz\_) · Biome Replacer (werdei) · Biome Sizes (someaddon) · Biomes O' Plenty (Forstride) · Biome Spawn Point (Serilum) · Bocchium (\_nArUTo\_) · Bookshelf (DarkhaxDev) · Botarium (CodexAdrian) · Builder's Delight (Tynoxs) · Catalogue (MrCrayfish) · CFM Refurbished: Watt About Power? (Tr3yMix) · Chalk (mortuusars) · Chunky (pop4959) · CleanView (LainMI) · Click Machine (Shadows\_of\_Fire) · Client Crafting (someaddon) · Cloth Config API (shedaniel) · Clumps (Jaredlll08) · Cobweb (CrystalSpider) · Collective (Serilum) · Colorwheel (djefrey) · Colorwheel Patcher (djefrey) · Comforts (TheIllusiveC4) · Configured (MrCrayfish) · Connectivity (someaddon) · Controllable (MrCrayfish) · Controlling (Jaredlll08) · CorgiLib (Corgi\_Taco) · CoroUtil (Corosus) · Corpse (henkelmax) · Cosmetic Armor Reworked (LainMI) · Crash Assistant (KostromDan) · Create (simibubi) · Create Better FPS (moepus) · Create Big Cannons (rbasamoyai) · Create: Central Kitchen (DragonsPlus) · Create Crafts & Additions (MRHminer) · Create Deco (talrey) · Create: Diesel Generators (George\_VI) · Create: Hypertubes (Rokzin) · Create: Interiors (a0a7) · Create: Radars (CeoOfGoogle1) · CreateStuffAdditions Fix (Noobanidus) · Create Stuff 'N Additions (Furti\_Two) · CreativeCore (CreativeMD) · Critters and Companions (joosh\_7889) · CullLessLeaves Reforged (Unofficial) (ccr4ft3r) · Cupboard (someaddon) · Curios API (TheIllusiveC4) · CustomNPCs-Unofficial (Goodbird) · Custom Portal API (Mysticpasta1) · Dark Paintings (DarkhaxDev) · DCTweaks (TqLxQuanZ) · DeceasedCraft++ (Bogdan\_Off) · Default Options (BlayTheNinth) · Default Server Properties (ErrorMikey) · Diet (TheIllusiveC4) · Display Delight (jkvin114) · Don't Punch My TACZ · DragN's Valiant Vehicles! (DragN0007) · DragN's VV: Refueled (Bogdan\_Off) · Drippy Loading Screen (Keksuccino) · Durability Tooltip (SuperMartijn642) · e4mc (vgskye) · Embeddium (FiniteReality) · EmbellishCraft (Mapper) · [EMF] Entity Model Features (Traben) · Enchantment Descriptions (DarkhaxDev) · Engineered Schematics (Muddykat) · Engineers Delight (Tomtaru) · Enhanced AI (Insane96) · Entity Culling (tr7zw) · EntityJS (Liopyu) · Equipment Compare (Grend\_G) · [ETF] Entity Texture Features - (Traben) · Euphoria Patches (SpacEagle17) · ExpandAbility (florensie) · Explosive Enhancement: Reforged (xylonity) · Exposure (mortuusars) · Extra Gore (Eruannie\_9) · Extreme sound muffler (LeoBeliik) · FancyMenu (Keksuccino) · Fancy Trinkets (McJty) · Farmer's Delight (vectorwing) · Fast Async World Save (someaddon) · FastBoot (dnlayu) · FastFurnace (Shadows\_of\_Fire) · Fast Leaf Decay (olafskiii) · Fastload (StockiesLad) · Fast Paintings (MehVahdJukaar) · FastSuite (Shadows\_of\_Fire) · FastWorkbench (Shadows\_of\_Fire) · FerriteCore (malte0811) · Flerovium (moepus) · FlickerFix (MutantGumdrop) · Forgified Fabric API (Su5eD) · Framework (MrCrayfish) · FTB Library (FTB) · FTB Quests (FTB) · FTB Teams (FTB) · FTB XMod Compat (FTB) · Fungal Infection: Spore (the\_harbinger69) · Game Discs (Tejty) · GeckoLib (Gecko) · Get It Together, Drops! (bl4ckscor3) · GlitchCore (TheAdubbz) · Global GameRules (GoryMoon) · GPUTape (MrToad) · Harvest with ease (CrystalSpider) · Horde Hoard (nojus) · Horror Elements mod (predator97427fr) · Iceberg (Grend\_G) · Icterine (mephodio) · ImmediatelyFast (RaphiMC) · Immersive Engineering (BluSunrize) · Immersive Fixes (MelodicCougar7) · Immersive Optimization (Conczin) · Immersive UI (SSKirillSS) · In Control! (McJty) · InsaneLib (Insane96) · Inventory HUD+ (dmitrylovin) · Item Filters (LatvianModder) · Item Highlighter (Grend\_G) · ItemPhysic Lite (CreativeMD) · Item Scrapper (keerdm) · JasonConfig (jeducklet) · Just Enough Immersive Multiblocks (aronson\_1) · Just Enough Items (JEI) (mezz) · Just Outdoor Stuffs (HyenSight) · Keerdm's Binoculars (keerdm) · Konkrete (Keksuccino) · Kotlin for Forge (thedarkcolour) · KubeJS (LatvianModder) · KubeJS Create (LatvianModder) · lazyyyyy (settingdust) · Legacy: [Let's Do] Bakery (satisfy) · Legendary Survival Overhaul (legendary\_workshop) · Legendary Tabs (legendary\_workshop) · Let Me Despawn (frikinjay) · [Let's Do] API (Cristelknight) · [Let's Do] Vinery (satisfy) · Load My F\*\*\*ing Tags (Blodhgarm) · Log Begone (AzureDoomC) · Longer Chat History (TheOriginalGolem) · Loot Journal (Obscuria) · Lootr (Noobanidus) · Mapper Base (Mapper) · Max Health Fix (DarkhaxDev) · McJtyLib (McJty) · MCreatorMemFix (Overcontrol1) · Melody (Keksuccino) · Merge Enchantments (Dplayend) · MmmMmmMmmMmm (Target Dummy) (MehVahdJukaar) · MOA DECOR: ART (moa666creator) · MOA DECOR: BATH (moa666creator) · MOA DECOR: SCIENCE (moa666creator) · Mob Sunscreen (Kreezxil) · Mobtimizations - Entity Performance Fixes (Corosus) · Model Gap Fix (MehVahdJukaar) · Moderately Enough Effect Descriptions (MEED) (NeonCranberries) · ModernFix (embeddedt) · Moonlight Lib (MehVahdJukaar) · Mouse Tweaks (YaLTeR) · MrCrayfish's Furniture Mod (Legacy) (MrCrayfish) · MrCrayfish's Furniture Mod: Refurbished (MrCrayfish) · MrCrayfish's Gun Mod [Unofficial] (TachibanaSherry) · M.R.U (IMB11) · Nameless Trinkets (Cozary) · NaNny (Qther) · Naturalist Lite (Starfish\_Studios) · Nature's Compass (Chaosyr) · Necronomicon API (ElocinDev) · Not Enough Recipe Book [NERB] (SSKirillSS) · OctoLib (SSKirillSS) · Oculus (Asek3) · Open Parties and Claims (xaero96) · Packet Fixer (TonimatasDEV) · ParCool+ / Compatibility Addon (alRex\_U) · ParCool! ~ Minecraft Parkour ~ (alRex\_U) · Particular Reforged (Project8gbDeRam) · Patchouli (Vazkii) · Pipez (henkelmax) · Placebo (Shadows\_of\_Fire) · playerAnimator (KosmX) · PlayerRevive (CreativeMD) · Plushie Buddies (subthy) · Polymorph (TheIllusiveC4) · Presence Footsteps (Paint\_Ninja) · Pretty Rain (Project8gbDeRam) · Pufferfish's Attributes (Pufferfish) · Pufferfish's Skills (Pufferfish) · Punchy · Puzzles Lib (Fuzs) · Quark (Vazkii) · Quests Kill Task Tweaks (MuonR) · Radium Reforged (Asek3) · Recipe Essentials (someaddon) · Re:Deco - Vanilla Furniture (oopsonlydelta) · Redirected (Txni) · Resistance Balancer (ElocinDev) · Rhino (LatvianModder) · Ritchie's Projectile Library (rbasamoyai) · Saturn (AbdElAziz333) · Scholar (mortuusars) · Searchables (Jaredlll08) · Security Craft (Geforce132) · Serene Seasons (TheAdubbz) · Server Performance - Smooth Chunk Save (someaddon) · Shots Fired (MelodicCougar7) · Shoulder Surfing Reloaded (\_ForgeUser21552638) · Simple Voice Chat (henkelmax) · Simply Light (Flanks255) · Sinytra Connector (Su5eD) · Small Ships (talhanation, metroite) · Smooth Boot (Reloaded) (AbdElAziz333) · Sodium Dynamic Lights (toni, LambdAurora) · Sodium/Embeddium Options API (Txni) · Sodium Extras (toni) · Sophisticated Backpacks (P3pp3rF1y) · Sophisticated Core (P3pp3rF1y) · Sound Physics Remastered (henkelmax) · Sounds (IMB11) · Spawner Control (Dplayend) · Spice of Life: Carrot Edition (lordcazsius) · StackablePotions (Cursed1nferno) · Starter Kit (Serilum) · Storage Drawers (Texelsaur) · Stylish Effects (Fuzs) · SuperMartijn642's Config Lib (SuperMartijn642) · SuperMartijn642's Core Lib (SuperMartijn642) · TaCZ Ammo Query (Mira090) · TACZ: Durability (jeducklet) · TaCZ Tweaks (MUKSC) · Tax Free Levels (Fourmisain) · TerraBlender (TheAdubbz) · Texels Paintings (builtwithtexels) · Texture Locale Redirector (Wulian233) · The Hordes (smileycorp) · The One Probe (McJty) · The Sound of Rain (JShep) · THE UNDEAD REVAMPED (punpanprolol) · Third Person Shooting: Zero (chloe\_koopa) · This Rocks! (Mrbysco) · Timeless & Classics Guns: Zero (Serene Wave Studio, Timeless Squad) · Toni's Immersive Lanterns (Txni) · Too Fast (Noobanidus) · Trash Cans (SuperMartijn642) · TrashSlot (BlayTheNinth) · Traveler's Titles (YUNGNICKYOUNG) · Tree Harvester (Serilum) · TxniLib (Txni) · UniLib (CDAGaming\_) · Vanillin (jozufozu) · Vertical Slabs Compat (MehVahdJukaar) · Voiceless Survival (armi) · Walkie-Talkie (Flaton) · Weapon Throw (dainxt) · What Are They Up To (Watut) (Corosus) · Wormhole (Portals) (SuperMartijn642) · Xaero's Minimap (xaero96) · Xaero's World Map (xaero96) · XP Tome (bl4ckscor3) · Yeetus Experimentus (Sunekaer) · YetAnotherConfigLib (isXander) · YUNG's API (YUNGNICKYOUNG) · Zeta (Vazkii) · Zombie Awareness (Corosus) · Zombie Extreme (DinosaurDoctorous)
+
+**Textures** : Fresh Moves (Ithan) · No Potion Particles (itsme64) · Legs and Arm's UNDEAD Pack (punpanprolol) · Tissou's Zombie Pack (Tissou) · No Enchant Glint (5E8A) · Lopy-Create-Pipez · MandalasGUI · Quark Programmer Art
+
+**Shaders** : Complementary Unbound (EminGT) · Spooklementary (SpacEagle17) · Photon (sixthsurge) · Bliss (Xonk)
+
+**Sons** : enregistrements libres de VSCO 2 Community Edition et d'OpenGameArt, retravaillés.
+
+</details>
+
+Un auteur manque, ou son nom est mal écrit ? Dis-le-nous, on corrige.
 
 Projet non officiel, sans lien avec Mojang, Microsoft ni l'équipe de DeceasedCraft.

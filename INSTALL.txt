@@ -4,14 +4,14 @@
 WHAT YOU NEED
 - Minecraft Java, purchased. Everyone needs their own.
 - A PC with at least 16 GB of memory and 5 GB of free space.
-- The file NEVERDAWN_1.0.1.zip, downloaded from the project page.
+- The file NEVERDAWN_1.1.0.zip, downloaded from the project page.
   DO NOT UNZIP IT.
 
 INSTALL (only once)
 1. Go to curseforge.com, download the CurseForge app and install it.
 2. Open it and choose Minecraft.
 3. Click "Create Custom Profile", then "Import".
-4. Pick NEVERDAWN_1.0.1.zip and wait until it is done.
+4. Pick NEVERDAWN_1.1.0.zip and wait until it is done.
 5. A warning mentions files that do not come from CurseForge:
    keep ALL files. Do not choose "CurseForge Files Only".
 6. CurseForge gear > Minecraft > Allocated Memory:
@@ -27,7 +27,13 @@ UPDATES
 Nothing to do. The zip is installed only once.
 At each launch, the game checks for a new version, downloads only what
 changed, then opens normally.
-Your worlds, key bindings and settings are left alone.
+A big version can take a few minutes: do not close the window.
+If it gets cut off, start the game again: it carries on from there.
+Your worlds and key bindings are left alone. A big version may change a few
+of the pack's settings; the old ones are kept in the folder noa_maj, then
+anciens.
+New places only appear in a world created after the update. Your old worlds
+stay playable.
 Without internet, the game opens with the version you already have.
 Do not add or remove mods: you could no longer join your friends.
 
