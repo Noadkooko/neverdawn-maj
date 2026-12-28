@@ -3,7 +3,7 @@
 <h1 align="center">NEVERDAWN</h1>
 <p align="center"><b>The end of the world has a story. And you can build what comes next.</b><br>
 A zombie apocalypse modpack for Minecraft Java 1.20.1, solo or with friends, in English and French.</p>
-<h2 align="center"><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/1.2.0/NEVERDAWN_1.2.0.zip">DOWNLOAD NEVERDAWN 1.2.0 (.zip)</a></h2>
+<h2 align="center"><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/1.2.1/NEVERDAWN_1.2.1.zip">DOWNLOAD NEVERDAWN 1.2.1 (.zip)</a></h2>
 <p align="center">Do not unzip the file: import it into CurseForge. <a href="#installer">Steps are here</a>.<br>
 <a href="README.md">Lire cette page en français</a></p>
 
@@ -292,7 +292,7 @@ Three game modes and more than 90 settings: how many infected, how fast, loot, h
 
 You need **Minecraft Java** (purchased) and the **CurseForge** app.
 
-1. Download **`NEVERDAWN_1.2.0.zip`**: [click here](https://github.com/Noadkooko/neverdawn-maj/releases/download/1.2.0/NEVERDAWN_1.2.0.zip). **Do not unzip it.**
+1. Download **`NEVERDAWN_1.2.1.zip`**: [click here](https://github.com/Noadkooko/neverdawn-maj/releases/download/1.2.1/NEVERDAWN_1.2.1.zip). **Do not unzip it.**
 2. Open CurseForge, choose **Minecraft**, then **Create Custom Profile** and **Import**. Pick the file.
 3. CurseForge mentions files that do not come from CurseForge: **keep all files**. Do not choose "CurseForge Files Only", or the game will not work.
 4. In CurseForge settings (the gear), Minecraft section, set the memory: [see the table](#pc).
