@@ -4,14 +4,14 @@
 CE QU'IL TE FAUT
 - Minecraft Java, acheté. Chacun doit avoir le sien.
 - Un PC avec au moins 16 Go de mémoire et 5 Go libres.
-- Le fichier NEVERDAWN_1.1.1.zip, téléchargé sur la page du projet.
+- Le fichier NEVERDAWN_1.2.0.zip, téléchargé sur la page du projet.
   NE LE DÉCOMPRESSE PAS.
 
 INSTALLER (une seule fois)
 1. Va sur curseforge.com, télécharge l'appli CurseForge et installe-la.
 2. Ouvre-la et choisis Minecraft.
 3. Clique sur "Create Custom Profile", puis sur "Import".
-4. Choisis le fichier NEVERDAWN_1.1.1.zip et attends la fin.
+4. Choisis le fichier NEVERDAWN_1.2.0.zip et attends la fin.
 5. Un avertissement parle de fichiers qui ne viennent pas de CurseForge :
    garde TOUS les fichiers. Ne choisis pas "CurseForge Files Only".
 6. Roue dentée de CurseForge > Minecraft > mémoire (Allocated Memory) :
@@ -48,6 +48,9 @@ JOUER AVEC DES AMIS
 La partie reste ouverte tant que l'hôte joue.
 
 UN PROBLÈME ?
+- Le jeu dit qu'il manque un mod : quelques mods se téléchargent chez leur
+  auteur. Vérifie ta connexion et relance le jeu. Si ça recommence, suis le
+  texte affiché ; il est aussi dans le dossier noa_maj.
 - Le jeu se ferme au démarrage : vérifie la mémoire (étape 6) et que tu as
   gardé tous les fichiers (étape 5).
 - Ça rame : choisis "petit PC", puis coupe les shaders.

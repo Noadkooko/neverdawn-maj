@@ -4,14 +4,14 @@
 WHAT YOU NEED
 - Minecraft Java, purchased. Everyone needs their own.
 - A PC with at least 16 GB of memory and 5 GB of free space.
-- The file NEVERDAWN_1.1.1.zip, downloaded from the project page.
+- The file NEVERDAWN_1.2.0.zip, downloaded from the project page.
   DO NOT UNZIP IT.
 
 INSTALL (only once)
 1. Go to curseforge.com, download the CurseForge app and install it.
 2. Open it and choose Minecraft.
 3. Click "Create Custom Profile", then "Import".
-4. Pick NEVERDAWN_1.1.1.zip and wait until it is done.
+4. Pick NEVERDAWN_1.2.0.zip and wait until it is done.
 5. A warning mentions files that do not come from CurseForge:
    keep ALL files. Do not choose "CurseForge Files Only".
 6. CurseForge gear > Minecraft > Allocated Memory:
@@ -48,6 +48,9 @@ PLAYING WITH FRIENDS
 The game stays open as long as the host is playing.
 
 SOMETHING WRONG?
+- The game says a mod is missing: a few mods are downloaded from their
+  author. Check your connection and start the game again. If it happens
+  again, follow the text on screen; it is also in the folder noa_maj.
 - The game closes while starting: check the memory (step 6) and that you
   kept all files (step 5).
 - It runs slowly: pick "small PC", then turn shaders off.
