@@ -3,13 +3,17 @@
 <h1 align="center">NEVERDAWN</h1>
 <p align="center"><b>The end of the world has a story. And you can build what comes next.</b><br>
 A zombie apocalypse modpack for Minecraft Java 1.20.1, solo or with friends, in English and French.</p>
-<h2 align="center"><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/1.2.1/NEVERDAWN_1.2.1.zip">DOWNLOAD NEVERDAWN 1.2.1 (.zip)</a></h2>
+<h2 align="center"><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/1.3.0/NEVERDAWN_1.3.0.zip">DOWNLOAD NEVERDAWN 1.3.0 (.zip)</a></h2>
 <p align="center">Do not unzip the file: import it into CurseForge. <a href="#installer">Steps are here</a>.<br>
 <a href="README.md">Lire cette page en français</a></p>
 
 > **Test version.** The pack is still being tested between friends, so expect a few bugs. The ones we know about are [listed below](#problemes).
 >
 > The screenshots were taken with the game in French. The game also plays in English.
+
+## New in 1.3
+
+**The cities rise.** 104 buildings across the 13 cities, every floor furnished, with a way up to the roof on foot. A first giant tower of 22 levels in the largest French city. Relief on the fronts and dressed roofs for the houses already there.
 
 ## New in 1.2
 
@@ -292,7 +296,7 @@ Three game modes and more than 90 settings: how many infected, how fast, loot, h
 
 You need **Minecraft Java** (purchased) and the **CurseForge** app.
 
-1. Download **`NEVERDAWN_1.2.1.zip`**: [click here](https://github.com/Noadkooko/neverdawn-maj/releases/download/1.2.1/NEVERDAWN_1.2.1.zip). **Do not unzip it.**
+1. Download **`NEVERDAWN_1.3.0.zip`**: [click here](https://github.com/Noadkooko/neverdawn-maj/releases/download/1.3.0/NEVERDAWN_1.3.0.zip). **Do not unzip it.**
 2. Open CurseForge, choose **Minecraft**, then **Create Custom Profile** and **Import**. Pick the file.
 3. CurseForge mentions files that do not come from CurseForge: **keep all files**. Do not choose "CurseForge Files Only", or the game will not work.
 4. In CurseForge settings (the gear), Minecraft section, set the memory: [see the table](#pc).

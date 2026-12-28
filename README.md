@@ -3,11 +3,15 @@
 <h1 align="center">NEVERDAWN</h1>
 <p align="center"><b>La fin du monde a une histoire. Et tu peux y bâtir la suite.</b><br>
 Un modpack d'apocalypse zombie pour Minecraft Java 1.20.1, seul ou entre amis, en français et en anglais.</p>
-<h2 align="center"><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/1.2.1/NEVERDAWN_1.2.1.zip">TÉLÉCHARGER NEVERDAWN 1.2.1 (.zip)</a></h2>
+<h2 align="center"><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/1.3.0/NEVERDAWN_1.3.0.zip">TÉLÉCHARGER NEVERDAWN 1.3.0 (.zip)</a></h2>
 <p align="center">Ne décompresse pas le fichier : importe-le dans CurseForge. <a href="#installer">Les étapes sont ici</a>.<br>
 <a href="README.en.md">Read this page in English</a></p>
 
 > **Version d'essai.** Le pack est encore testé entre amis : il peut rester des bugs. Ceux qu'on connaît sont [écrits plus bas](#problemes).
+
+## Nouveau dans la 1.3
+
+**Les villes prennent de la hauteur.** 104 immeubles dans les 13 villes, avec tous les étages meublés et un chemin à pied jusqu'au toit. Une première tour géante de 22 niveaux dans la plus grande ville française. Des façades en relief et des toits habillés sur les maisons déjà présentes.
 
 ## Nouveau dans la 1.2
 
@@ -290,7 +294,7 @@ Trois modes de jeu et plus de 90 réglages : le nombre d'infectés, leur vitesse
 
 Il te faut **Minecraft Java** (acheté) et l'appli **CurseForge**.
 
-1. Télécharge le fichier **`NEVERDAWN_1.2.1.zip`** : [clique ici](https://github.com/Noadkooko/neverdawn-maj/releases/download/1.2.1/NEVERDAWN_1.2.1.zip). **Ne le décompresse pas.**
+1. Télécharge le fichier **`NEVERDAWN_1.3.0.zip`** : [clique ici](https://github.com/Noadkooko/neverdawn-maj/releases/download/1.3.0/NEVERDAWN_1.3.0.zip). **Ne le décompresse pas.**
 2. Ouvre CurseForge, choisis **Minecraft**, puis **Create Custom Profile** et **Import**. Choisis le fichier.
 3. CurseForge parle de fichiers qui ne viennent pas de chez lui : **garde tous les fichiers**. Ne choisis pas « CurseForge Files Only », sinon le jeu ne marche pas.
 4. Dans les réglages de CurseForge (la roue dentée), partie Minecraft, règle la mémoire : [voir le tableau](#pc).
