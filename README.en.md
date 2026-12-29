@@ -3,13 +3,32 @@
 <h1 align="center">NEVERDAWN</h1>
 <p align="center"><b>The end of the world has a story. And you can build what comes next.</b><br>
 A zombie apocalypse modpack for Minecraft Java 1.20.1, solo or with friends, in English and French.</p>
-<h2 align="center"><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/1.3.0/NEVERDAWN_1.3.0.zip">DOWNLOAD NEVERDAWN 1.3.0 (.zip)</a></h2>
+<h2 align="center"><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/1.4.0/NEVERDAWN_1.4.0.zip">DOWNLOAD NEVERDAWN 1.4.0 (.zip)</a></h2>
 <p align="center">Do not unzip the file: import it into CurseForge. <a href="#installer">Steps are here</a>.<br>
 <a href="README.md">Lire cette page en français</a></p>
+
+<p align="center"><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/bande-annonce/NEVERDAWN_trailer.mp4"><img src="images/trailer.jpg" alt="Watch the trailer (3 min, 30 MB)" width="100%"></a><br>
+<b><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/bande-annonce/NEVERDAWN_trailer.mp4">Watch the trailer (3 min, 30 MB)</a></b> · <a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/bande-annonce/NEVERDAWN_trailer_HD.mp4">best quality, 316 MB</a></p>
 
 > **Test version.** The pack is still being tested between friends, so expect a few bugs. The ones we know about are [listed below](#problemes).
 >
 > The screenshots were taken with the game in French. The game also plays in English.
+
+## New in 1.4
+
+29 December 2026: **take to the sea.**
+
+- **Three boats to restore** part by part: a rowboat, a small sailboat and a fishing boat
+- **Two abandoned harbours** to take back, with a pier you can upgrade *(new world)*
+- **21 more large buildings** in six cities: towers, hotels, a hospital, a station, a city hall
+- **Safe havens rebuilt** bigger: Le Havre, Pont-Clos, Quai Neuf, Basse-Chute, Les Terrasses, the abbey and the market village
+- **The Rafts**, an inhabited floating village, and destroyed markets *(new world)*
+- **Real recordings** for voices, alarms, tools and engines
+
+<table>
+<tr><td width="50%"><img src="images/v14_bateaux.jpg" alt="The three boats, upgraded"><br><em>The three boats, upgraded</em></td><td width="50%"><img src="images/v14_ports.jpg" alt="The fishing harbour to take back"><br><em>The fishing harbour to take back</em></td></tr>
+<tr><td width="50%"><img src="images/v14_geants.jpg" alt="A hotel in the largest American city"><br><em>A hotel in the largest American city</em></td><td width="50%"><img src="images/v14_refuges.jpg" alt="Le Havre from above"><br><em>Le Havre from above</em></td></tr>
+</table>
 
 ## New in 1.3
 
@@ -47,6 +66,7 @@ The full list is in the game, on the "What's new" screen, with a summary on [the
 | [Places](#lieux) | [One menu](#menu) | [Common questions](#questions) |
 | | [With friends](#plusieurs) | [Thanks](#merci) |
 | | [Your game, your settings](#reglages) | |
+| | [Vehicles and boats](#vehicules) | |
 
 <a name="histoire"></a>
 ## The last bulletin
@@ -154,6 +174,8 @@ Alongside it, the big quest book holds more than 1,300 quests. It guides you fro
 - **Four safe towns**: a station, a bridge, rooftops and a dam. At least two of them in every world *(new world)*
 - **La Casse**: bandits settled in a scrapyard. They will not attack you. They pay for hunting the infected, by weight. Work with them, or don't *(new world)*
 - **Up to five small ruined towns** to take back *(new world)*
+- **The Rafts**: an inhabited floating village, far from the coast. You need a boat to reach it *(new world)*
+- **A sailing school and a fishing harbour**, abandoned, to take back and live by the water *(new world)*
 - **The Last Table**: a casino that survivors have brought back to life. Roulette, blackjack, slot machines, and a vault in the basement
 - **And all the rest**: a power plant, a castle, military bases, a zoo, a theme park, an ocean liner…
 
@@ -224,6 +246,21 @@ He has twelve levels and four branches to learn: tough, fangs, nose, carrier. He
 <p align="center"><img src="images/chien_fiche.jpg" alt="The sheet of Milo, a hunting dog: his health, his gear and his skills" width="100%"></p>
 
 If he dies, his bags stay there, marked on the map. You would rather not? One setting makes him always get back up.
+
+<a name="vehicules"></a>
+## Vehicles and boats
+
+Wrecks are not just scenery. Some can be brought back on the spot, part by part: fifteen vehicles to drive and three boats.
+
+<p align="center"><img src="images/v14_bateaux_menu.jpg" alt="A rowboat engine with its removable parts" width="70%"></p>
+
+- **Right-click a wreck** with a toolbox in hand: you see what is missing
+- Parts can be found, taken from other wrecks or crafted at the mechanic's workshop
+- Engine, armour, storage, lights: every addition has an upside and a downside
+- **The sailboat** needs no fuel, and you can sleep in it. **The fishing boat** has the largest hold
+- **The pier** of a sea camp lets you refuel, then maintain your boats
+
+---
 
 <a name="voyage"></a>
 ## Travelling
@@ -296,7 +333,7 @@ Three game modes and more than 90 settings: how many infected, how fast, loot, h
 
 You need **Minecraft Java** (purchased) and the **CurseForge** app.
 
-1. Download **`NEVERDAWN_1.3.0.zip`**: [click here](https://github.com/Noadkooko/neverdawn-maj/releases/download/1.3.0/NEVERDAWN_1.3.0.zip). **Do not unzip it.**
+1. Download **`NEVERDAWN_1.4.0.zip`**: [click here](https://github.com/Noadkooko/neverdawn-maj/releases/download/1.4.0/NEVERDAWN_1.4.0.zip). **Do not unzip it.**
 2. Open CurseForge, choose **Minecraft**, then **Create Custom Profile** and **Import**. Pick the file.
 3. CurseForge mentions files that do not come from CurseForge: **keep all files**. Do not choose "CurseForge Files Only", or the game will not work.
 4. In CurseForge settings (the gear), Minecraft section, set the memory: [see the table](#pc).
@@ -369,7 +406,9 @@ Advancement Plaques (Grend\_G) · AI Improvements (QueenOfMissiles) · AllTheLea
 
 **Shaders**: Complementary Unbound (EminGT) · Spooklementary (SpacEagle17) · Photon (sixthsurge) · Bliss (Xonk)
 
-**Sounds**: free recordings from VSCO 2 Community Edition and OpenGameArt, reworked.
+**Sounds**: free recordings from VSCO 2 Community Edition and OpenGameArt, reworked. The real sounds added in 1.4 are credited one by one in `CREDITS_SONS.txt`, shipped with the pack.
+
+**Trailer music**: 'Penumbra', 'Uprising', 'Emergent', 'Convergence', 'Simulacra', 'Juggernaut', 'Memories Of Stone' by [Scott Buckley](https://www.scottbuckley.com.au), released under [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 </details>
 

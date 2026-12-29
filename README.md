@@ -3,11 +3,30 @@
 <h1 align="center">NEVERDAWN</h1>
 <p align="center"><b>La fin du monde a une histoire. Et tu peux y bâtir la suite.</b><br>
 Un modpack d'apocalypse zombie pour Minecraft Java 1.20.1, seul ou entre amis, en français et en anglais.</p>
-<h2 align="center"><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/1.3.0/NEVERDAWN_1.3.0.zip">TÉLÉCHARGER NEVERDAWN 1.3.0 (.zip)</a></h2>
+<h2 align="center"><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/1.4.0/NEVERDAWN_1.4.0.zip">TÉLÉCHARGER NEVERDAWN 1.4.0 (.zip)</a></h2>
 <p align="center">Ne décompresse pas le fichier : importe-le dans CurseForge. <a href="#installer">Les étapes sont ici</a>.<br>
 <a href="README.en.md">Read this page in English</a></p>
 
+<p align="center"><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/bande-annonce/NEVERDAWN_bande-annonce.mp4"><img src="images/bande_annonce.jpg" alt="Voir la bande-annonce (3 min, 30 Mo)" width="100%"></a><br>
+<b><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/bande-annonce/NEVERDAWN_bande-annonce.mp4">Voir la bande-annonce (3 min, 30 Mo)</a></b> · <a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/bande-annonce/NEVERDAWN_bande-annonce_HD.mp4">meilleure qualité, 316 Mo</a></p>
+
 > **Version d'essai.** Le pack est encore testé entre amis : il peut rester des bugs. Ceux qu'on connaît sont [écrits plus bas](#problemes).
+
+## Nouveau dans la 1.4
+
+Le 29 décembre 2026 : **prends la mer.**
+
+- **Trois bateaux à retaper** pièce par pièce : une barque, un petit voilier et un bateau de pêche
+- **Deux ports abandonnés** à reprendre, avec un ponton qui s'améliore *(monde neuf)*
+- **21 grands bâtiments de plus** dans six villes : tours, hôtels, hôpital, gare, mairie
+- **Les refuges reconstruits** en plus grand : Le Havre, Pont-Clos, Quai Neuf, Basse-Chute, Les Terrasses, l'abbaye et le village-marché
+- **Les Radeaux**, un village flottant habité, et des marchés détruits *(monde neuf)*
+- **De vrais sons** pour les voix, les alarmes, les outils et les moteurs
+
+<table>
+<tr><td width="50%"><img src="images/v14_bateaux.jpg" alt="Les trois bateaux, améliorés"><br><em>Les trois bateaux, améliorés</em></td><td width="50%"><img src="images/v14_ports.jpg" alt="Le port de pêche à reprendre"><br><em>Le port de pêche à reprendre</em></td></tr>
+<tr><td width="50%"><img src="images/v14_geants.jpg" alt="Un hôtel de la plus grande ville américaine"><br><em>Un hôtel de la plus grande ville américaine</em></td><td width="50%"><img src="images/v14_refuges.jpg" alt="Le Havre, vu du ciel"><br><em>Le Havre, vu du ciel</em></td></tr>
+</table>
 
 ## Nouveau dans la 1.3
 
@@ -45,6 +64,7 @@ La liste complète est dans le jeu, écran « Nouveautés », et en résumé sur
 | [Les lieux](#lieux) | [Un seul menu](#menu) | [Questions fréquentes](#questions) |
 | | [À plusieurs](#plusieurs) | [Merci](#merci) |
 | | [Ta partie, tes réglages](#reglages) | |
+| | [Véhicules et bateaux](#vehicules) | |
 
 <a name="histoire"></a>
 ## Le dernier bulletin
@@ -152,6 +172,8 @@ La page Missions réunit tout ce qu'on t'a demandé. Suis une mission, et elle r
 - **Quatre villes sûres** : une gare, un pont, des toits et un barrage. Il y en a au moins deux par monde *(monde neuf)*
 - **La Casse** : des bandits installés dans une casse automobile. Ils ne t'attaquent pas. Ils paient la chasse aux infectés, au poids. Tu travailles avec eux, ou pas *(monde neuf)*
 - **Jusqu'à cinq petites villes détruites** à reprendre *(monde neuf)*
+- **Les Radeaux** : un village flottant habité, loin des côtes. Il faut un bateau pour l'atteindre *(monde neuf)*
+- **Une école de voile et un port de pêche** abandonnés, à reprendre pour y vivre au bord de l'eau *(monde neuf)*
 - **Le Dernier Tapis** : un casino que des survivants ont remis en marche. Roulette, blackjack, machines à sous, et une chambre forte au sous-sol
 - **Et tout le reste** : une centrale, un château, des bases militaires, un zoo, un parc d'attractions, un paquebot…
 
@@ -222,6 +244,21 @@ Il a douze niveaux et quatre branches à apprendre : costaud, crocs, flair, port
 <p align="center"><img src="images/chien_fiche.jpg" alt="La fiche de Milo, chien de chasse : sa santé, son équipement et ses compétences" width="100%"></p>
 
 S'il meurt, ses sacoches restent sur place, marquées sur la carte. Tu ne veux pas de ça ? Un réglage fait qu'il se relève toujours.
+
+<a name="vehicules"></a>
+## Véhicules et bateaux
+
+Les épaves ne servent pas qu'à décorer. Certaines se remettent en état, sur place, pièce par pièce : quinze véhicules à rouler et trois bateaux.
+
+<p align="center"><img src="images/v14_bateaux_menu.jpg" alt="Le moteur d'une barque, avec ses pièces à démonter" width="70%"></p>
+
+- **Clic droit sur une épave**, caisse à outils en main : tu vois ce qu'il manque
+- Les pièces se trouvent, se démontent ailleurs ou se fabriquent à l'atelier de mécanique
+- Moteur, blindage, coffre, lumière : chaque ajout a un avantage et un défaut
+- **Le voilier** avance sans essence, et on y dort. **Le bateau de pêche** a la plus grande cale
+- **Le ponton** d'un camp de mer sert à faire le plein, puis à entretenir tes bateaux
+
+---
 
 <a name="voyage"></a>
 ## Voyager
@@ -294,7 +331,7 @@ Trois modes de jeu et plus de 90 réglages : le nombre d'infectés, leur vitesse
 
 Il te faut **Minecraft Java** (acheté) et l'appli **CurseForge**.
 
-1. Télécharge le fichier **`NEVERDAWN_1.3.0.zip`** : [clique ici](https://github.com/Noadkooko/neverdawn-maj/releases/download/1.3.0/NEVERDAWN_1.3.0.zip). **Ne le décompresse pas.**
+1. Télécharge le fichier **`NEVERDAWN_1.4.0.zip`** : [clique ici](https://github.com/Noadkooko/neverdawn-maj/releases/download/1.4.0/NEVERDAWN_1.4.0.zip). **Ne le décompresse pas.**
 2. Ouvre CurseForge, choisis **Minecraft**, puis **Create Custom Profile** et **Import**. Choisis le fichier.
 3. CurseForge parle de fichiers qui ne viennent pas de chez lui : **garde tous les fichiers**. Ne choisis pas « CurseForge Files Only », sinon le jeu ne marche pas.
 4. Dans les réglages de CurseForge (la roue dentée), partie Minecraft, règle la mémoire : [voir le tableau](#pc).
@@ -367,7 +404,9 @@ Advancement Plaques (Grend\_G) · AI Improvements (QueenOfMissiles) · AllTheLea
 
 **Shaders** : Complementary Unbound (EminGT) · Spooklementary (SpacEagle17) · Photon (sixthsurge) · Bliss (Xonk)
 
-**Sons** : enregistrements libres de VSCO 2 Community Edition et d'OpenGameArt, retravaillés.
+**Sons** : enregistrements libres de VSCO 2 Community Edition et d'OpenGameArt, retravaillés. Les vrais sons ajoutés dans la 1.4 sont crédités un par un dans `CREDITS_SONS.txt`, livré avec le pack.
+
+**Musiques de la bande-annonce** : 'Penumbra', 'Uprising', 'Emergent', 'Convergence', 'Simulacra', 'Juggernaut', 'Memories Of Stone' by [Scott Buckley](https://www.scottbuckley.com.au), released under [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 </details>
 
