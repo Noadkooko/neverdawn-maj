@@ -3,7 +3,7 @@
 <h1 align="center">NEVERDAWN</h1>
 <p align="center"><b>The end of the world has a story. And you can build what comes next.</b><br>
 A zombie apocalypse modpack for Minecraft Java 1.20.1, solo or with friends, in English and French.</p>
-<h2 align="center"><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/1.4.0/NEVERDAWN_1.4.0.zip">DOWNLOAD NEVERDAWN 1.4.0 (.zip)</a></h2>
+<h2 align="center"><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/1.4.1/NEVERDAWN_1.4.1.zip">DOWNLOAD NEVERDAWN 1.4.1 (.zip)</a></h2>
 <p align="center">Do not unzip the file: import it into CurseForge. <a href="#installer">Steps are here</a>.<br>
 <a href="README.md">Lire cette page en français</a></p>
 
@@ -13,6 +13,23 @@ A zombie apocalypse modpack for Minecraft Java 1.20.1, solo or with friends, in 
 > **Test version.** The pack is still being tested between friends, so expect a few bugs. The ones we know about are [listed below](#problemes).
 >
 > The screenshots were taken with the game in French. The game also plays in English.
+
+## New in 1.4.1
+
+**Halt! Who goes there?**
+
+- **Guards at the gate** of all ten inhabited places: the first time, they stop you and ask what you came for
+- **Ravaged villages**: rubble, roadblocks, furniture and wrecks in the streets of 50 village and hamlet layouts
+- **The abbey, the market and the Rafts** with twice as many people, tents, laundry and supplies
+- **Tales of the road**: debris, wrecks and abandoned camps between towns
+- **Always a lead to follow**: the Missions page suggests where to go, and each character explains their role when you first meet
+
+In an existing world, places you already came near keep their old look.
+
+<table>
+<tr><td width="50%"><img src="images/v141_gardes.jpg" alt="A guard at the abbey gate"><br><em>A guard at the abbey gate</em></td><td width="50%"><img src="images/v141_villages.jpg" alt="A village street"><br><em>A village street</em></td></tr>
+<tr><td width="50%"><img src="images/v141_abbaye.jpg" alt="The abbey courtyard"><br><em>The abbey courtyard</em></td><td width="50%"><img src="images/v141_routes.jpg" alt="A tractor left on the road"><br><em>A tractor left on the road</em></td></tr>
+</table>
 
 ## New in 1.4
 
@@ -333,7 +350,7 @@ Three game modes and more than 90 settings: how many infected, how fast, loot, h
 
 You need **Minecraft Java** (purchased) and the **CurseForge** app.
 
-1. Download **`NEVERDAWN_1.4.0.zip`**: [click here](https://github.com/Noadkooko/neverdawn-maj/releases/download/1.4.0/NEVERDAWN_1.4.0.zip). **Do not unzip it.**
+1. Download **`NEVERDAWN_1.4.1.zip`**: [click here](https://github.com/Noadkooko/neverdawn-maj/releases/download/1.4.1/NEVERDAWN_1.4.1.zip). **Do not unzip it.**
 2. Open CurseForge, choose **Minecraft**, then **Create Custom Profile** and **Import**. Pick the file.
 3. CurseForge mentions files that do not come from CurseForge: **keep all files**. Do not choose "CurseForge Files Only", or the game will not work.
 4. In CurseForge settings (the gear), Minecraft section, set the memory: [see the table](#pc).

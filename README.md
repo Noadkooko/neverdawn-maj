@@ -3,7 +3,7 @@
 <h1 align="center">NEVERDAWN</h1>
 <p align="center"><b>La fin du monde a une histoire. Et tu peux y bâtir la suite.</b><br>
 Un modpack d'apocalypse zombie pour Minecraft Java 1.20.1, seul ou entre amis, en français et en anglais.</p>
-<h2 align="center"><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/1.4.0/NEVERDAWN_1.4.0.zip">TÉLÉCHARGER NEVERDAWN 1.4.0 (.zip)</a></h2>
+<h2 align="center"><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/1.4.1/NEVERDAWN_1.4.1.zip">TÉLÉCHARGER NEVERDAWN 1.4.1 (.zip)</a></h2>
 <p align="center">Ne décompresse pas le fichier : importe-le dans CurseForge. <a href="#installer">Les étapes sont ici</a>.<br>
 <a href="README.en.md">Read this page in English</a></p>
 
@@ -11,6 +11,23 @@ Un modpack d'apocalypse zombie pour Minecraft Java 1.20.1, seul ou entre amis, e
 <b><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/bande-annonce/NEVERDAWN_bande-annonce.mp4">Voir la bande-annonce (3 min, 30 Mo)</a></b> · <a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/bande-annonce/NEVERDAWN_bande-annonce_HD.mp4">meilleure qualité, 316 Mo</a></p>
 
 > **Version d'essai.** Le pack est encore testé entre amis : il peut rester des bugs. Ceux qu'on connaît sont [écrits plus bas](#problemes).
+
+## Nouveau dans la 1.4.1
+
+**Halte ! Qui va là ?**
+
+- **Des gardes à l'entrée** des dix lieux habités : la première fois, ils t'arrêtent et te demandent ce que tu viens faire
+- **Des villages dévastés** : gravats, barrages, meubles sortis et épaves dans les rues de 50 modèles de villages et de hameaux
+- **L'abbaye, le marché et les Radeaux** deux fois plus peuplés, avec des tentes, du linge et des réserves
+- **Des routes qui racontent** : débris, épaves et camps abandonnés entre les villes
+- **Toujours une piste à suivre** : la page Missions propose où aller, et chaque personnage explique son rôle à la première rencontre
+
+Dans une partie commencée, les lieux déjà approchés gardent leur ancien aspect.
+
+<table>
+<tr><td width="50%"><img src="images/v141_gardes.jpg" alt="Un garde à la porte de l'abbaye"><br><em>Un garde à la porte de l'abbaye</em></td><td width="50%"><img src="images/v141_villages.jpg" alt="La rue d'un village"><br><em>La rue d'un village</em></td></tr>
+<tr><td width="50%"><img src="images/v141_abbaye.jpg" alt="La cour de l'abbaye"><br><em>La cour de l'abbaye</em></td><td width="50%"><img src="images/v141_routes.jpg" alt="Un tracteur abandonné sur la route"><br><em>Un tracteur abandonné sur la route</em></td></tr>
+</table>
 
 ## Nouveau dans la 1.4
 
@@ -331,7 +348,7 @@ Trois modes de jeu et plus de 90 réglages : le nombre d'infectés, leur vitesse
 
 Il te faut **Minecraft Java** (acheté) et l'appli **CurseForge**.
 
-1. Télécharge le fichier **`NEVERDAWN_1.4.0.zip`** : [clique ici](https://github.com/Noadkooko/neverdawn-maj/releases/download/1.4.0/NEVERDAWN_1.4.0.zip). **Ne le décompresse pas.**
+1. Télécharge le fichier **`NEVERDAWN_1.4.1.zip`** : [clique ici](https://github.com/Noadkooko/neverdawn-maj/releases/download/1.4.1/NEVERDAWN_1.4.1.zip). **Ne le décompresse pas.**
 2. Ouvre CurseForge, choisis **Minecraft**, puis **Create Custom Profile** et **Import**. Choisis le fichier.
 3. CurseForge parle de fichiers qui ne viennent pas de chez lui : **garde tous les fichiers**. Ne choisis pas « CurseForge Files Only », sinon le jeu ne marche pas.
 4. Dans les réglages de CurseForge (la roue dentée), partie Minecraft, règle la mémoire : [voir le tableau](#pc).
