@@ -3,7 +3,7 @@
 <h1 align="center">NEVERDAWN</h1>
 <p align="center"><b>La fin du monde a une histoire. Et tu peux y bâtir la suite.</b><br>
 Un modpack d'apocalypse zombie pour Minecraft Java 1.20.1, seul ou entre amis, en français et en anglais.</p>
-<h2 align="center"><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/1.4.2/NEVERDAWN_1.4.2.zip">TÉLÉCHARGER NEVERDAWN 1.4.2 (.zip)</a></h2>
+<h2 align="center"><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/1.5.0/NEVERDAWN_1.5.0.zip">TÉLÉCHARGER NEVERDAWN 1.5.0 (.zip)</a></h2>
 <p align="center">Ne décompresse pas le fichier : importe-le dans CurseForge. <a href="#installer">Les étapes sont ici</a>.<br>
 <a href="README.en.md">Read this page in English</a></p>
 
@@ -11,6 +11,27 @@ Un modpack d'apocalypse zombie pour Minecraft Java 1.20.1, seul ou entre amis, e
 <b><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/bande-annonce/NEVERDAWN_bande-annonce.mp4">Voir la bande-annonce (3 min, 30 Mo)</a></b> · <a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/bande-annonce/NEVERDAWN_bande-annonce_HD.mp4">meilleure qualité, 316 Mo</a></p>
 
 > **Version d'essai.** Le pack est encore testé entre amis : il peut rester des bugs. Ceux qu'on connaît sont [écrits plus bas](#problemes).
+
+## Nouveau dans la 1.5
+
+**Les villes en grand.**
+
+- **Choisis tes villes** à la création du monde : moyennes ou grandes, mélangées, françaises ou américaines *(monde neuf)*
+- **41 grands bâtiments à visiter** dans les grandes villes : prison, opéra, gazomètre, vélodrome, banque, tour de télévision, hôtel rond, centre des congrès… avec de vraies enseignes en relief *(monde neuf)*
+- **Trois premières missions de bâtiments**, dans les grandes villes seulement : le journal L'Écho, le onzième étage de l'hôtel rond et la résidence Orion *(monde neuf)*
+- **La marina**, un troisième camp de bord de mer à reprendre *(monde neuf)*
+- **Sept refuges qui n'ont pas tenu** : un pont, une gare, un barrage, des toits, une abbaye, un camp flottant et un casino *(monde neuf)*
+- **L'aéroport, l'hippodrome et le casino** refaits
+- **Un lexique des lieux** dans le Carnet, avec ce qu'il te reste à trouver
+- **En créatif, tout est gratuit** dans nos mods. En survie, rien ne change
+
+Une partie déjà commencée garde ses villes : la taille et le style se choisissent à la création du monde, pour toute la partie. Un lieu déjà approché garde son ancien aspect.
+
+<table>
+<tr><td width="50%"><img src="images/v150_villes.jpg" alt="Un quartier d'une grande ville française"><br><em>Un quartier d'une grande ville française</em></td><td width="50%"><img src="images/v150_geants.jpg" alt="La maison d'arrêt"><br><em>La maison d'arrêt</em></td></tr>
+<tr><td width="50%"><img src="images/v150_missions.jpg" alt="Le siège du journal L'Écho"><br><em>Le siège du journal L'Écho</em></td><td width="50%"><img src="images/v150_tombes.jpg" alt="Un pont habité, tombé dans sa ravine"><br><em>Un pont habité, tombé dans sa ravine</em></td></tr>
+<tr><td width="50%"><img src="images/v150_marina.jpg" alt="La marina abandonnée"><br><em>La marina abandonnée</em></td><td width="50%"><img src="images/v150_hippodrome.jpg" alt="L'hippodrome refait"><br><em>L'hippodrome refait</em></td></tr>
+</table>
 
 ## Nouveau dans la 1.4.2
 
@@ -195,6 +216,8 @@ La page Missions réunit tout ce qu'on t'a demandé. Suis une mission, et elle r
 - **Jusqu'à cinq petites villes détruites** à reprendre *(monde neuf)*
 - **Les Radeaux** : un village flottant habité, loin des côtes. Il faut un bateau pour l'atteindre *(monde neuf)*
 - **Une école de voile et un port de pêche** abandonnés, à reprendre pour y vivre au bord de l'eau *(monde neuf)*
+- **Une marina** abandonnée, le troisième camp de bord de mer *(monde neuf)*
+- **Des refuges détruits** : un pont, une gare, un barrage, des toits, une abbaye, un camp flottant et un casino où personne n'a tenu *(monde neuf)*
 - **Le Dernier Tapis** : un casino que des survivants ont remis en marche. Roulette, blackjack, machines à sous, et une chambre forte au sous-sol
 - **Et tout le reste** : une centrale, un château, des bases militaires, un zoo, un parc d'attractions, un paquebot…
 
@@ -340,6 +363,7 @@ Tout se fait seul ou entre amis. L'hôte crée la partie, ouvre la salle d'atten
 
 Trois modes de jeu et plus de 90 réglages : le nombre d'infectés, leur vitesse, le butin, les hordes, les boss, l'expérience, ton chien, les pièges.
 
+- Des villes moyennes ou grandes, mélangées, françaises ou américaines : ça se choisit à la création, pour toute la partie
 - La chaleur, le froid ou la soif t'embêtent ? Coupe-les
 - Pas envie de hordes ? Un réglage, et il n'y en a plus
 - Envie d'un défi ? Une seule vie, ou le bouton « Aléatoire » qui tire tout au sort
@@ -352,7 +376,7 @@ Trois modes de jeu et plus de 90 réglages : le nombre d'infectés, leur vitesse
 
 Il te faut **Minecraft Java** (acheté) et l'appli **CurseForge**.
 
-1. Télécharge le fichier **`NEVERDAWN_1.4.2.zip`** : [clique ici](https://github.com/Noadkooko/neverdawn-maj/releases/download/1.4.2/NEVERDAWN_1.4.2.zip). **Ne le décompresse pas.**
+1. Télécharge le fichier **`NEVERDAWN_1.5.0.zip`** : [clique ici](https://github.com/Noadkooko/neverdawn-maj/releases/download/1.5.0/NEVERDAWN_1.5.0.zip). **Ne le décompresse pas.**
 2. Ouvre CurseForge, choisis **Minecraft**, puis **Create Custom Profile** et **Import**. Choisis le fichier.
 3. CurseForge parle de fichiers qui ne viennent pas de chez lui : **garde tous les fichiers**. Ne choisis pas « CurseForge Files Only », sinon le jeu ne marche pas.
 4. Dans les réglages de CurseForge (la roue dentée), partie Minecraft, règle la mémoire : [voir le tableau](#pc).
@@ -382,13 +406,14 @@ Tes mondes et tes touches ne bougent pas. Une grande version peut changer quelqu
 | **Mémoire à donner au jeu** | 8 Go sur un PC de 16 Go, 10 Go sur un PC de 32 Go |
 | **Place libre** | 5 Go |
 
-Dans ton premier monde, le jeu te demande si ton PC est petit, moyen ou puissant, et s'adapte. Si ça rame encore, coupe les shaders. On n'a pas encore essayé assez de PC pour conseiller une carte graphique.
+Dans ton premier monde, le jeu te demande si ton PC est petit, moyen ou puissant, et s'adapte. Si ça rame encore, coupe les shaders. Les grandes villes demandent plus à ton PC : dans le doute, crée ton monde en villes moyennes. On n'a pas encore essayé assez de PC pour conseiller une carte graphique.
 
 <a name="problemes"></a>
 ## Problèmes connus
 
 - Le pack a surtout été essayé par nous. Il a peu tourné sur d'autres PC.
 - Des plantages ont été signalés à l'auteur d'Accelerated Rendering sur certaines cartes AMD. Si le jeu plante ou s'affiche mal, dis-nous ta carte graphique.
+- On n'a pas encore mesuré les images par seconde dans les grandes villes.
 - Le nouveau menu n'a pas encore été essayé à la manette.
 - Quelques bâtiments de ta ville, comme l'école ou la scierie, servent surtout de décor pour l'instant.
 - La toute première recherche d'objet, juste après l'entrée dans un monde, peut figer le jeu quelques secondes.

@@ -3,7 +3,7 @@
 <h1 align="center">NEVERDAWN</h1>
 <p align="center"><b>The end of the world has a story. And you can build what comes next.</b><br>
 A zombie apocalypse modpack for Minecraft Java 1.20.1, solo or with friends, in English and French.</p>
-<h2 align="center"><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/1.4.2/NEVERDAWN_1.4.2.zip">DOWNLOAD NEVERDAWN 1.4.2 (.zip)</a></h2>
+<h2 align="center"><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/1.5.0/NEVERDAWN_1.5.0.zip">DOWNLOAD NEVERDAWN 1.5.0 (.zip)</a></h2>
 <p align="center">Do not unzip the file: import it into CurseForge. <a href="#installer">Steps are here</a>.<br>
 <a href="README.md">Lire cette page en français</a></p>
 
@@ -13,6 +13,27 @@ A zombie apocalypse modpack for Minecraft Java 1.20.1, solo or with friends, in 
 > **Test version.** The pack is still being tested between friends, so expect a few bugs. The ones we know about are [listed below](#problemes).
 >
 > The screenshots were taken with the game in French. The game also plays in English.
+
+## New in 1.5
+
+**The big cities.**
+
+- **Choose your cities** when you create a world: medium or big, mixed, French or American *(new world)*
+- **41 large buildings to explore** in big cities: prison, opera house, gasworks, velodrome, bank, TV tower, round hotel, convention centre… with real raised signs *(new world)*
+- **The first three building missions**, in big cities only: the newspaper L'Écho, the eleventh floor of the round hotel and the Orion residence *(new world)*
+- **The marina**, a third seaside camp to take back *(new world)*
+- **Seven refuges that fell**: a bridge, a station, a dam, rooftops, an abbey, a floating camp and a casino *(new world)*
+- **The airport, the racecourse and the casino** redone
+- **A lexicon of places** in the Notebook, with what is left to find
+- **In creative, everything is free** in our mods. Survival is unchanged
+
+A world already started keeps its cities: size and style are chosen when the world is created, for good. A place you already came near keeps its old look.
+
+<table>
+<tr><td width="50%"><img src="images/v150_villes.jpg" alt="A district of a big French city"><br><em>A district of a big French city</em></td><td width="50%"><img src="images/v150_geants.jpg" alt="The prison"><br><em>The prison</em></td></tr>
+<tr><td width="50%"><img src="images/v150_missions.jpg" alt="The offices of the newspaper L'Écho"><br><em>The offices of the newspaper L'Écho</em></td><td width="50%"><img src="images/v150_tombes.jpg" alt="An inhabited bridge, fallen into its ravine"><br><em>An inhabited bridge, fallen into its ravine</em></td></tr>
+<tr><td width="50%"><img src="images/v150_marina.jpg" alt="The abandoned marina"><br><em>The abandoned marina</em></td><td width="50%"><img src="images/v150_hippodrome.jpg" alt="The racecourse, redone"><br><em>The racecourse, redone</em></td></tr>
+</table>
 
 ## New in 1.4.2
 
@@ -197,6 +218,8 @@ Alongside it, the big quest book holds more than 1,300 quests. It guides you fro
 - **Up to five small ruined towns** to take back *(new world)*
 - **The Rafts**: an inhabited floating village, far from the coast. You need a boat to reach it *(new world)*
 - **A sailing school and a fishing harbour**, abandoned, to take back and live by the water *(new world)*
+- **A marina**, abandoned: the third seaside camp *(new world)*
+- **Destroyed refuges**: a bridge, a station, a dam, rooftops, an abbey, a floating camp and a casino where nobody held out *(new world)*
 - **The Last Table**: a casino that survivors have brought back to life. Roulette, blackjack, slot machines, and a vault in the basement
 - **And all the rest**: a power plant, a castle, military bases, a zoo, a theme park, an ocean liner…
 
@@ -342,6 +365,7 @@ Everything works solo or together. The host creates the game, opens the waiting 
 
 Three game modes and more than 90 settings: how many infected, how fast, loot, hordes, bosses, experience, your dog, the traps.
 
+- Medium or big cities, mixed, French or American: you choose when you create the world, for good
 - Heat, cold or thirst get on your nerves? Turn them off
 - Not in the mood for hordes? One setting, and there are none
 - Fancy a challenge? A single life, or the "Random" button that draws everything at random
@@ -354,7 +378,7 @@ Three game modes and more than 90 settings: how many infected, how fast, loot, h
 
 You need **Minecraft Java** (purchased) and the **CurseForge** app.
 
-1. Download **`NEVERDAWN_1.4.2.zip`**: [click here](https://github.com/Noadkooko/neverdawn-maj/releases/download/1.4.2/NEVERDAWN_1.4.2.zip). **Do not unzip it.**
+1. Download **`NEVERDAWN_1.5.0.zip`**: [click here](https://github.com/Noadkooko/neverdawn-maj/releases/download/1.5.0/NEVERDAWN_1.5.0.zip). **Do not unzip it.**
 2. Open CurseForge, choose **Minecraft**, then **Create Custom Profile** and **Import**. Pick the file.
 3. CurseForge mentions files that do not come from CurseForge: **keep all files**. Do not choose "CurseForge Files Only", or the game will not work.
 4. In CurseForge settings (the gear), Minecraft section, set the memory: [see the table](#pc).
@@ -384,13 +408,14 @@ Your worlds and key bindings stay as they are. A big version may change a few of
 | **Memory to give the game** | 8 GB on a 16 GB PC, 10 GB on a 32 GB PC |
 | **Free space** | 5 GB |
 
-In your first world, the game asks whether your PC is small, medium or powerful, and adapts. If it still runs slowly, turn shaders off. We have not tried enough PCs yet to recommend a graphics card.
+In your first world, the game asks whether your PC is small, medium or powerful, and adapts. If it still runs slowly, turn shaders off. Big cities ask more of your PC: when in doubt, create your world with medium cities. We have not tried enough PCs yet to recommend a graphics card.
 
 <a name="problemes"></a>
 ## Known issues
 
 - The pack has mostly been tested by us. It has not run on many other PCs.
 - Crashes on some AMD cards have been reported to the author of Accelerated Rendering. If the game crashes or looks wrong, tell us your graphics card.
+- We haven't measured frames per second in big cities yet.
 - The new menu has not been tried with a controller yet.
 - A few buildings in your town, such as the school or the sawmill, are mostly decoration for now.
 - The very first item search, right after entering a world, can freeze the game for a few seconds.
