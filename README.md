@@ -3,7 +3,7 @@
 <h1 align="center">NEVERDAWN</h1>
 <p align="center"><b>La fin du monde a une histoire. Et tu peux y bâtir la suite.</b><br>
 Un modpack d'apocalypse zombie pour Minecraft Java 1.20.1, seul ou entre amis, en français et en anglais.</p>
-<h2 align="center"><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/1.5.0/NEVERDAWN_1.5.0.zip">TÉLÉCHARGER NEVERDAWN 1.5.0 (.zip)</a></h2>
+<h2 align="center"><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/1.5.1/NEVERDAWN_1.5.1.zip">TÉLÉCHARGER NEVERDAWN 1.5.1 (.zip)</a></h2>
 <p align="center">Ne décompresse pas le fichier : importe-le dans CurseForge. <a href="#installer">Les étapes sont ici</a>.<br>
 <a href="README.en.md">Read this page in English</a></p>
 
@@ -11,6 +11,27 @@ Un modpack d'apocalypse zombie pour Minecraft Java 1.20.1, seul ou entre amis, e
 <b><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/bande-annonce/NEVERDAWN_bande-annonce.mp4">Voir la bande-annonce (3 min, 30 Mo)</a></b> · <a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/bande-annonce/NEVERDAWN_bande-annonce_HD.mp4">meilleure qualité, 316 Mo</a></p>
 
 > **Version d'essai.** Le pack est encore testé entre amis : il peut rester des bugs. Ceux qu'on connaît sont [écrits plus bas](#problemes).
+
+## Nouveau dans la 1.5.1
+
+**Mieux guidés, ensemble.**
+
+- **Une fenêtre « Amis »** à la création de l'aventure : vous vous voyez sur la carte et vous partagez le refuge, les missions, les événements, les relais et les lieux découverts
+- **Chacun est payé** : une mission finie par un ami est finie pour tout le groupe, avec la récompense entière pour tous
+- **Un réglage « Partage entre amis »** pour ceux qui veulent tout découvrir seuls, et un bouton pour garder un relais pour soi
+- **Une page Missions rangée** : histoire, missions secondaires, événements. Chaque étape dit où aller, pourquoi, et quoi faire
+- **Un seul événement à la fois**, jamais pendant un combat ou une discussion
+- **Des dialogues propres à chacun** dans tous les lieux habités, qui changent selon ta réputation
+- **Le danger écrit en clair** à l'arrivée, de calme à mortel
+- **Le guide avec F6**, donné à tous, qui propose la bonne page au bon moment
+- **Le marché, l'abbaye, les Radeaux et le casino protégés** : on ne peut plus y casser, y poser ou y voler
+
+Tout marche dans une partie déjà commencée.
+
+<table>
+<tr><td width="50%"><img src="images/v151_amis.jpg" alt="Le rappel, si tu oublies un ami"><br><em>Le rappel, si tu oublies un ami</em></td><td width="50%"><img src="images/v151_missions.jpg" alt="La page Missions"><br><em>La page Missions</em></td></tr>
+<tr><td width="50%"><img src="images/v151_voix.jpg" alt="Hanna, au village-marché"><br><em>Hanna, au village-marché</em></td><td width="50%"><img src="images/v151_danger.jpg" alt="Le danger, écrit à l'arrivée"><br><em>Le danger, écrit à l'arrivée</em></td></tr>
+</table>
 
 ## Nouveau dans la 1.5
 
@@ -352,6 +373,7 @@ Tu préfères les anciens écrans ? Une case du carnet les remet. Et un écran �
 Tout se fait seul ou entre amis. L'hôte crée la partie, ouvre la salle d'attente et invite. Tout le monde regarde l'intro, choisit son métier et se réveille en même temps. On peut aussi rejoindre plus tard, et relever un ami à terre.
 
 - **On décide ensemble.** Dans une discussion, chacun vote pour la réponse
+- **Ajoute tes amis** avant de commencer : carte, refuge, missions et relais en commun, ou pas, selon tes réglages
 - **Un service se partage**, et chaque participant touche sa prime
 - **Fonde un clan**, avec des rangs, des votes et jusqu'à trois villes
 - Chaque joueur peut avoir sa maison dans la ville
@@ -376,7 +398,7 @@ Trois modes de jeu et plus de 90 réglages : le nombre d'infectés, leur vitesse
 
 Il te faut **Minecraft Java** (acheté) et l'appli **CurseForge**.
 
-1. Télécharge le fichier **`NEVERDAWN_1.5.0.zip`** : [clique ici](https://github.com/Noadkooko/neverdawn-maj/releases/download/1.5.0/NEVERDAWN_1.5.0.zip). **Ne le décompresse pas.**
+1. Télécharge le fichier **`NEVERDAWN_1.5.1.zip`** : [clique ici](https://github.com/Noadkooko/neverdawn-maj/releases/download/1.5.1/NEVERDAWN_1.5.1.zip). **Ne le décompresse pas.**
 2. Ouvre CurseForge, choisis **Minecraft**, puis **Create Custom Profile** et **Import**. Choisis le fichier.
 3. CurseForge parle de fichiers qui ne viennent pas de chez lui : **garde tous les fichiers**. Ne choisis pas « CurseForge Files Only », sinon le jeu ne marche pas.
 4. Dans les réglages de CurseForge (la roue dentée), partie Minecraft, règle la mémoire : [voir le tableau](#pc).
@@ -413,6 +435,7 @@ Dans ton premier monde, le jeu te demande si ton PC est petit, moyen ou puissant
 
 - Le pack a surtout été essayé par nous. Il a peu tourné sur d'autres PC.
 - Des plantages ont été signalés à l'auteur d'Accelerated Rendering sur certaines cartes AMD. Si le jeu plante ou s'affiche mal, dis-nous ta carte graphique.
+- Le partage entre amis a surtout été essayé avec des joueurs simulés. Si quelque chose ne se partage pas, dis-nous quoi.
 - On n'a pas encore mesuré les images par seconde dans les grandes villes.
 - Le nouveau menu n'a pas encore été essayé à la manette.
 - Quelques bâtiments de ta ville, comme l'école ou la scierie, servent surtout de décor pour l'instant.

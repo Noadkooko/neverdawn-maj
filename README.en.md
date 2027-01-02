@@ -3,7 +3,7 @@
 <h1 align="center">NEVERDAWN</h1>
 <p align="center"><b>The end of the world has a story. And you can build what comes next.</b><br>
 A zombie apocalypse modpack for Minecraft Java 1.20.1, solo or with friends, in English and French.</p>
-<h2 align="center"><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/1.5.0/NEVERDAWN_1.5.0.zip">DOWNLOAD NEVERDAWN 1.5.0 (.zip)</a></h2>
+<h2 align="center"><a href="https://github.com/Noadkooko/neverdawn-maj/releases/download/1.5.1/NEVERDAWN_1.5.1.zip">DOWNLOAD NEVERDAWN 1.5.1 (.zip)</a></h2>
 <p align="center">Do not unzip the file: import it into CurseForge. <a href="#installer">Steps are here</a>.<br>
 <a href="README.md">Lire cette page en français</a></p>
 
@@ -13,6 +13,27 @@ A zombie apocalypse modpack for Minecraft Java 1.20.1, solo or with friends, in 
 > **Test version.** The pack is still being tested between friends, so expect a few bugs. The ones we know about are [listed below](#problemes).
 >
 > The screenshots were taken with the game in French. The game also plays in English.
+
+## New in 1.5.1
+
+**Better guided, together.**
+
+- **A “Friends” window** when you create the adventure: you see each other on the map and share the refuge, missions, events, wayposts and discovered places
+- **Everyone gets paid**: a mission finished by a friend is finished for the whole group, with the full reward for all
+- **A “Sharing between friends” setting** for those who want to discover everything alone, and a button to keep a waypost to yourself
+- **A sorted Missions page**: story, side missions, events. Each step says where to go, why, and what to do
+- **One event at a time**, never during a fight or a conversation
+- **Dialogues of their own for everyone** in all inhabited places, changing with your reputation
+- **Danger in plain words** when you arrive, from calm to deadly
+- **The guide on F6**, given to everyone, suggesting the right page at the right time
+- **The market, the abbey, the Rafts and the casino are protected**: no more breaking, placing or stealing there
+
+Everything works in a world already started.
+
+<table>
+<tr><td width="50%"><img src="images/v151_amis.jpg" alt="The reminder, if you forget a friend"><br><em>The reminder, if you forget a friend</em></td><td width="50%"><img src="images/v151_missions.jpg" alt="The Missions page"><br><em>The Missions page</em></td></tr>
+<tr><td width="50%"><img src="images/v151_voix.jpg" alt="Hanna, at the market village"><br><em>Hanna, at the market village</em></td><td width="50%"><img src="images/v151_danger.jpg" alt="Danger, written on arrival"><br><em>Danger, written on arrival</em></td></tr>
+</table>
 
 ## New in 1.5
 
@@ -354,6 +375,7 @@ Prefer the old screens? A box in the notebook brings them back. And a "What's ne
 Everything works solo or together. The host creates the game, opens the waiting room and sends invites. Everyone watches the intro, picks a job and wakes up at the same time. You can also join later, and revive a downed friend.
 
 - **You decide together.** In a conversation, everyone votes for the answer
+- **Add your friends** before you start: map, refuge, missions and wayposts in common, or not, depending on your settings
 - **A favour can be shared**, and everyone who takes part gets the reward
 - **Start a clan**, with ranks, votes and up to three towns
 - Every player can have a house in the town
@@ -378,7 +400,7 @@ Three game modes and more than 90 settings: how many infected, how fast, loot, h
 
 You need **Minecraft Java** (purchased) and the **CurseForge** app.
 
-1. Download **`NEVERDAWN_1.5.0.zip`**: [click here](https://github.com/Noadkooko/neverdawn-maj/releases/download/1.5.0/NEVERDAWN_1.5.0.zip). **Do not unzip it.**
+1. Download **`NEVERDAWN_1.5.1.zip`**: [click here](https://github.com/Noadkooko/neverdawn-maj/releases/download/1.5.1/NEVERDAWN_1.5.1.zip). **Do not unzip it.**
 2. Open CurseForge, choose **Minecraft**, then **Create Custom Profile** and **Import**. Pick the file.
 3. CurseForge mentions files that do not come from CurseForge: **keep all files**. Do not choose "CurseForge Files Only", or the game will not work.
 4. In CurseForge settings (the gear), Minecraft section, set the memory: [see the table](#pc).
@@ -415,6 +437,7 @@ In your first world, the game asks whether your PC is small, medium or powerful,
 
 - The pack has mostly been tested by us. It has not run on many other PCs.
 - Crashes on some AMD cards have been reported to the author of Accelerated Rendering. If the game crashes or looks wrong, tell us your graphics card.
+- Sharing between friends was mostly tested with simulated players. If something isn't shared, tell us what.
 - We haven't measured frames per second in big cities yet.
 - The new menu has not been tried with a controller yet.
 - A few buildings in your town, such as the school or the sawmill, are mostly decoration for now.
